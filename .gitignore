@@ -1,0 +1,25 @@
+# macOS
+.DS_Store
+
+# C++ Compiled Files & Build Folders
+*.o
+*.out
+*.exe
+*.dSYM/
+build/
+
+# Swift / Xcode
+*.xcodeproj/xcuserdata/
+*.xcworkspace/xcuserdata/
+DerivedData/
+.swiftpm/
+
+# CLion / CMake
+.idea/
+cmake-build-*/
+
+# Copyrighted books — never commit
+04_Books/
+
+# Extensionless binaries
+01_Assessments/cpp/cpp_exercise_1
