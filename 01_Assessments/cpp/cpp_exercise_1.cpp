@@ -16,4 +16,4 @@ int main(){
 
 	return 0;
 }
-// getline takes the input and then it will save it to the name variable
+// getline takes the input, and then it will save it to the name variable
