@@ -5,7 +5,7 @@
 
   ## How it works
   - 🔵 **Blue Day = C++** — *C++ and Algorithmic Thinking for the Complete Beginner* (Bouras, 3rd Ed.)
-  - 🟠 **Orange Day = Swift** — *Swift: A Step-by-Step Guide for Absolute Beginners* (Bell) + Xcode
+  - 🟠 **Orange Day = Swift** — *The Swift Programming Language* (Apple, free) + Xcode
   - Alternate daily, 1 rest day per week. C++ sets the pace; Swift days rebuild the same exercises.
 
   ## Repo layout

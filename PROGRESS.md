@@ -9,7 +9,7 @@
 
 ## Book Checkpoints
 - **🔵 C++ (*Bouras 3rd Ed.*):** Ch. 1–3 done. Next: Ch. 4.
-- **🟠 Swift (*Daniel Bell*):** Not started (Ch. 1). Book isn't in `04_Books/` yet.
+- **🟠 Swift (*The Swift Programming Language, 6.2* — `04_Books/swift_book.epub`):** Not started. Next: The Basics.
 
 ## Completed Concepts & Exercises
 - [x] C++ compiler & console environment set up (CLion → Apple clang 21.0.0, CMake 4.4.2 + Ninja, LLDB 21.1.7)
