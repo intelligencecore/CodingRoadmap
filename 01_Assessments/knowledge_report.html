@@ -36,20 +36,20 @@
 <body>
 
 <h1>Knowledge Report: C++ &amp; Swift</h1>
-<p class="sub">Last updated: December 3, 2026 · After Bouras 5.8 (C++) · Before TSPL The Basics (Swift) · Phase 1, Module 1 → 2</p>
+<p class="sub">Last updated: December 5, 2026 · After Bouras Ch. 5 (C++) · TSPL The Basics in progress (Swift) · Phase 1, Module 1 → 2</p>
 
 <h2>At a Glance</h2>
 <table>
   <tr><th>Area</th><th>Level</th><th>Estimate</th></tr>
   <tr><td>C++ Module 1: Setup, I/O</td><td class="ok">Solid</td><td><span class="bar"><span style="width:85%"></span></span>~85%</td></tr>
-  <tr><td>C++ Module 2: Variables, Types, Operators</td><td class="warn">In progress</td><td><span class="bar"><span style="width:35%"></span></span>~35%</td></tr>
+  <tr><td>C++ Module 2: Variables, Types, Operators</td><td class="warn">In progress</td><td><span class="bar"><span style="width:40%"></span></span>~40%</td></tr>
   <tr><td>C++ Modules 3–6</td><td class="bad">Not started</td><td><span class="bar"><span style="width:2%"></span></span>~0–5%</td></tr>
   <tr><td>Swift Module 1: Setup, I/O</td><td class="warn">Just started</td><td><span class="bar sw"><span style="width:10%"></span></span>~10%</td></tr>
   <tr><td>Swift Modules 2–7</td><td class="bad">Not started</td><td><span class="bar sw"><span style="width:0%"></span></span>0%</td></tr>
 </table>
 
 <h2 class="cpp">🔵 C++ (Bouras 3rd Ed.)</h2>
-<p class="sub">Chapters done: 1–3 (Dec 1) · 4–5.7 read, 5.8 True/False done (Dec 3) · Next: 5.9 → Ch. 6 → Ch. 7</p>
+<p class="sub">Chapters done: 1–3 (Dec 1) · 4 read · 5 done: 5.8 (Dec 3), 5.9–5.10 (Dec 5) · Next: Ch. 6 → Ch. 7–8</p>
 <div class="curve" id="curve-cpp"></div>
 
 <h3>What you know</h3>
@@ -65,10 +65,17 @@
   <tr><td>Include what you use: <code>&lt;string&gt;</code> for <code>std::string</code></td><td>Exercise 1</td></tr>
   <tr><td><code>cin &gt;&gt;</code> stops at whitespace and leaves the rest in the input buffer; <code>std::getline(std::cin, s)</code> reads the whole line</td><td>"Richie Smith" test</td></tr>
   <tr><td><code>%</code> remainder: the right number fits into the left; if left &lt; right, the result is the left number</td><td><code>4 % 10</code>, <code>3 % 7</code>, <code>15 % 7</code>, <code>10 % 4</code> all correct by the end</td></tr>
-  <tr><td><code>% 0</code> is undefined behavior</td><td>Edge case noted in <code>mod_check.cpp</code></td></tr>
+  <tr><td><code>% 0</code> is undefined behavior</td><td>Discussed Dec 3 (note not yet added to <code>mod_check.cpp</code>)</td></tr>
   <tr><td>Variables vs. constants; <code>const</code>; declare before use; names turn into memory addresses when compiled</td><td>5.8: Q1, Q3, Q4, Q10, Q16, Q17</td></tr>
   <tr><td>Literal types: <code>10.0</code> is real, <code>"10.0"</code> is a string, <code>'w'</code> is a char; <code>bool</code> holds only <code>true</code>/<code>false</code></td><td>5.8: Q5–Q8</td></tr>
   <tr><td>Naming: digits allowed but not first; no spaces; <code>UPPER_SNAKE_CASE</code> for constants</td><td>5.8: Q9, Q11, Q13, Q15</td></tr>
+  <tr><td>Variables live in RAM while the program runs, not in secondary storage</td><td>5.9: Q1</td></tr>
+  <tr><td>Static typing: a variable holds one value at a time, and its type is fixed at declaration; <code>int age = "twenty-five";</code> and <code>char c = "w";</code> won't compile</td><td>5.9: Q2, Q6 (Q6 after a guided retry)</td></tr>
+  <tr><td>Quotes decide the type: no quotes = number or <code>bool</code>, <code>' '</code> = <code>char</code>, <code>" "</code> = string</td><td>5.9: Q4–Q6; 5.10 Ex. 1 (4/4)</td></tr>
+  <tr><td><code>const</code> can't change while the program runs; to change it, edit the source and recompile</td><td>5.9: Q8</td></tr>
+  <tr><td><code>-</code> isn't allowed in names because the compiler reads it as subtraction</td><td>5.9: Q7</td></tr>
+  <tr><td>Choosing a type from a description; digit labels (phone number, SSN) are strings because you never do math with them</td><td>5.10 Ex. 2 (4/4), Ex. 3</td></tr>
+  <tr><td>Declaration syntax <code>type name = value;</code>; C++ is case-sensitive (<code>std::string</code>, not <code>std::String</code>)</td><td>5.10 Ex. 3 (both fixed after a hint)</td></tr>
 </table>
 
 <h3>Weak spots</h3>
@@ -76,10 +83,11 @@
   <tr><th>Issue</th><th>Status</th><th>Fix</th></tr>
   <tr><td>Swapping the numbers in <code>%</code> when the left one is smaller</td><td class="warn">Fixed, needs watching</td><td>Before every <code>%</code>, ask "is the left number smaller?"</td></tr>
   <tr><td>Flowchart assignment arrow (5.8 Q2)</td><td class="bad">Missed</td><td>Left arrow only: <code>num ← 5</code></td></tr>
-  <tr><td>"Must" vs. "should" in true/false questions (5.8 Q12)</td><td class="bad">Missed</td><td><em>must / always / only / either</em> decide the answer</td></tr>
-  <tr><td>Naming rules vs. conventions (5.8 Q14)</td><td class="warn">Partial</td><td>Rules: the compiler enforces them. Conventions: style choices.</td></tr>
+  <tr><td>Absolute words: "must" vs. "should" (5.8 Q12), "completely" (5.9 Q3)</td><td class="warn">Improving</td><td>Test the option for zero exceptions. 5.9 Q8 ("never") passed the test on its own; Q3 needed a guided retry.</td></tr>
+  <tr><td>Naming rules vs. conventions (5.8 Q14)</td><td class="warn">Improving (5.9 Q7 correct)</td><td>Rules: the compiler enforces them. Conventions: style choices.</td></tr>
   <tr><td>Integer division, <code>cout</code> dropping <code>.0</code>, left-to-right <code>/ * %</code></td><td class="bad">Not learned</td><td>Ch. 7 (Sat Dec 5)</td></tr>
   <tr><td>Trace tables</td><td class="bad">Not learned</td><td>Redo Ch. 7 Ex. 7 with a trace table</td></tr>
+  <tr><td>Skipping the "why": letter answers given without a reason (5.9 Q1, Q4, Q5)</td><td class="warn">Open</td><td>Every answer gets a reason. Explain why the wrong options are wrong, too.</td></tr>
   <tr><td>Code hygiene: indentation, comments that go out of date, consistent prompt style</td><td class="warn">Ongoing</td><td>Review each program before compiling</td></tr>
 </table>
 
@@ -113,7 +121,8 @@ const CURVES = {
     points: [
       { date: "2026-11-29", pct: 1.7, note: "Diagnostic" },
       { date: "2026-12-01", pct: 9.2, note: "Ch. 1–3" },
-      { date: "2026-12-03", pct: 20.0, note: "Ch. 4–5.8" }
+      { date: "2026-12-03", pct: 20.0, note: "Ch. 4–5.8" },
+      { date: "2026-12-05", pct: 20.8, note: "Ch. 5" }
     ]
   },
   swift: {

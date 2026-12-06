@@ -12,7 +12,7 @@
   | Folder | Contents |
   |---|---|
   | `01_Assessments/` | Diagnostic tests and skill reports |
-  | `02_Days/` | One folder per study day: notes + exercises |
+  | `02_Days/` | One folder per study day, named `MonDD_Color` (e.g. `Dec05_Blue`): notes + exercises |
   | `03_Portfolio_Projects/` | Real projects (from Month 6) |
   | `PLAN.md` | Full 12-month syllabus and monthly schedule |
   | `PROGRESS.md` | Where I am right now |

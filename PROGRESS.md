@@ -2,35 +2,44 @@
 
 ## Current Status
 - **Active Phase:** Phase 1 — Programming Foundations
-- **Active Module:** Module 1 — Setup & Basics (Bouras Ch. 1–6)
-- **Last Session:** Tuesday, December 1, 2026 — 🔵 Blue Day (C++) — Bouras Ch. 1–3 ✅
-- **Next Scheduled Day:** Wednesday, December 2, 2026 — 🟠 Orange Day (Swift) — Xcode/Playgrounds setup, `print()`, `readLine()` + Diagnostic Q4
-- **Next Blue Day:** Thursday, December 3, 2026 — Bouras Ch. 4–6 (start with the open `%` practice problem)
+- **Active Module:** Module 1 → 2 (Bouras Ch. 1–6 / TSPL The Basics)
+- **Last Session:** Saturday, December 5, 2026, 🔵 Blue Day (C++). Finished Ch. 5 (5.9 8/8, 5.10 Ex. 1–3). Started Ch. 6: 6.1–6.2 output, 6.3 leftover `\n` trap seen by running `leftover.cpp`. Ended mid-6.3 (had to go to work).
+- **Resume Here (next Blue Day, Tue Dec 8):** fix `02_Days/Dec05_Blue/leftover.cpp` with the one-line `cin` fix from Bouras 6.3 (PDF page 104), run it with `21` and `Richie Marte` → 6.2 `\t` tab → 6.4 True/False + 6.5 Multiple Choice → Ch. 7–8. Behind plan by about 2 Blue Days: Ch. 7–8 (planned Dec 5) moves to Dec 8, and everything after shifts.
+- **Next Orange Day:** Monday, December 7, 2026 — start with the open P2 nested-comment test, then TSPL The Basics → Integers, Floating-Point Numbers, Type Safety and Type Inference
 
 ## Book Checkpoints
-- **🔵 C++ (*Bouras 3rd Ed.*):** Ch. 1–3 done. Next: Ch. 4.
-- **🟠 Swift (*The Swift Programming Language, 6.2* — `04_Books/swift_book.epub`):** Not started. Next: The Basics.
+- **🔵 C++ (*Bouras 3rd Ed.*):** Ch. 1–3 done (Dec 1). Ch. 4–5.7 read, 5.8 True/False done (Dec 3). **Ch. 5 done** (5.9 + 5.10 on Dec 5). Ch. 6.1–6.2 covered, 6.3 in progress. Next: finish 6.3 → 6.4–6.5 → Ch. 7.
+- **🟠 Swift (*The Swift Programming Language, 6.2* — `04_Books/swift_book.epub`):** The Basics in progress — Constants and Variables ✅, Comments ✅, Semicolons ✅. Next: Integers.
 
 ## Completed Concepts & Exercises
 - [x] C++ compiler & console environment set up (CLion → Apple clang 21.0.0, CMake 4.4.2 + Ninja, LLDB 21.1.7)
-- [ ] Swift Playgrounds / Xcode environment set up
-- [x] First C++ program compiled and run (`01_Assessments/cpp/cpp_exercise_1.cpp`: name input → greeting)
-- [ ] First Swift "Hello, World!" run
-- [x] Bouras Ch. 1 review: RAM vs. secondary storage, compiler vs. interpreter (all correct after guided retries)
-- [x] Bouras Ch. 2: IDE = editor + compiler/interpreter + debugger; found the compiler in CLion Toolchains
-- [x] Bouras Ch. 3: setup skimmed; Boost 1.90.0 is installed
-
-## Pre-Launch Diagnostic
-- **Status:** C++ part done. Swift Q4 is on Wed Dec 2, then generate `01_Assessments/Pre-Launch_Skill_Assessment_Nov2026.pdf`.
-- **C++ estimates:** Module 1 ~70% · Module 2 ~20% · Module 3 ~0–5% (inferred) · Modules 4–6 ~0% (inferred)
-- **Overall C++ level:** Beginner. Module 1 solid; Module 2 not yet learned. No chapters skipped.
-- **Self-reported:** Beginner in both C++ and Swift.
+- [x] Swift toolchain in terminal (Swift 6.4.2, `swift file.swift`); GNU nano 9.3 installed with line numbers (`~/.nanorc`)
+- [x] First C++ program (`01_Assessments/cpp/cpp_exercise_1.cpp`)
+- [x] C++ compiled by hand: `02_Days/Dec03_Blue/mod_check.cpp` (`clang++ -std=c++20 -Wall`)
+- [x] Bouras Ch. 1–3 reviews; Ch. 5.8 True/False
+- [x] Bouras 5.9: 8/8 (Dec 5 redo from Q1). Q1 RAM, Q2 one value + fixed type, Q3 "completely" (guided), Q4 `-5`, Q5 `true` not `"true"`, Q6 char = single quotes (guided), Q7 `-` read as subtraction, Q8 `const` can't change while running, only by editing source + recompiling
+- [x] Bouras 5.10 Ex. 1 (4/4), Ex. 2 (4/4), Ex. 3 (phone/SSN as strings; fixed `std::String` and `double 60.3,;` after hints)
+- [x] Static typing: `int age = "twenty-five";` and `char c = "w";` won't compile
+- [x] 6.1–6.2: `cout` adds no spaces or line breaks; one `\n` = next line, two in a row = blank line (predicted `Sum:11Done` / `Bye`)
+- [x] 6.3 trap observed: `cin >> age` leaves `\n`, so `getline` reads an empty string and never pauses (`[] is 21`). Also saw non-number input into `int` fail and set `age` to 0
+- [x] Knowledge report updated after Ch. 5 (C++ curve point Dec 5 ≈ 21%); PDF rebuilt
+- [x] `%` remainder fixed (`4 % 10`, `3 % 7`, `15 % 7`, `10 % 4` correct)
+- [x] Swift Diagnostic Q4 (`01_Assessments/swift/swift_exercise_1.swift`): `readLine()` + `??` + `let`, verified with name / no input
+- [x] Swift `let` vs `var`, type inference (`10` → Int, `10.0` → Double, `"10"` → String), type annotations
+- [x] Swift comments (nesting `/* /* */ */` compiles), semicolons only for multiple statements on one line
 
 ## Roadblocks & Notes for Next Session
-- **`%` (remainder) is not mastered yet.** You tend to swap the two numbers when the left one is smaller. P2 `23 % 6` ✅. P1 `4 % 10` ❌ (answered 2, which is the result for `10 % 4`), and its retry is open. Rule: `a % b` = "Fit `b` into `a`. What's left of `a`?" Check with `a = b × boxes + leftover`.
-- Other operator misconceptions to fix on Dec 5 (Ch. 7–8): `/` and `%` run left to right; text in quotes inside `cout` is printed as-is; `cout` drops `.0` from whole-number doubles; integer division throws away the decimal part.
-- Habits to build: always give the final answer after a guided retry; show your working (trace tables) instead of guessing.
-- Dec 3: compile one program by hand in the terminal (`clang++ file.cpp -o name`).
-- Dec 12 (Ch. 14): Boost is installed, but clang can't find it by default. Add `-I/opt/homebrew/include` or configure it in CMake.
-- The compiled binary `01_Assessments/cpp/cpp_exercise_1` has no file extension, so `.gitignore` doesn't catch it. Fix this before running `git init`.
-- Full session details are in `claude_progress_notes.md`.
+- **Open (Mon Dec 7):** In `01_Assessments/swift/p2.swift`, delete only the inner `/*`. Prediction was "still compiles". Run it and read the first `error:` line.
+- **Swift `String` vs `String?`:** `readLine()` returns `String?`. Enter-only gives `""`, not `nil`, so `??` doesn't catch it (prints `Hello, !`). Fix needs `if` → Module 3 (Dec 16). Full optionals → Module 7.
+- **Declare vs assign:** deleting the `let` line left `name = ...` → "cannot find 'name' in scope". Assigning never creates.
+- **"Ignored" ≠ "doesn't compile":** compiled = normal output; not compiled = `error:` lines and nothing runs.
+- **Weak spots from Dec 3 (C++ 5.8):** flowchart assignment arrow (`num ← 5`), "must" vs "should" in true/false questions, naming rules vs conventions.
+- **Not learned yet (Tue Dec 8, Ch. 7–8):** integer division, `cout` drops `.0`, left-to-right `/ * %`, trace tables (redo Ch. 7 Ex. 7 with one).
+- **6.3 still open:** predicted wrong twice before running it (said `name` = "Richie", then "2 characters"). After the fix, be able to explain in your own words what the extra line removes and why it goes before `getline`.
+- **Habit: always give the "why".** Q1, Q4, Q5 answered with a letter only. Explain why the wrong options are wrong, too.
+- **Absolute words:** test the option for zero exceptions ("completely" false, "never" true for `const`). Don't assume an absolute word means false.
+- **Output answers:** put predicted program output in a code block so line breaks show exactly.
+- **Code hygiene:** `swift_exercise_1.swift` still has tab indentation and a trailing space on line 9.
+- **Repo cleanup:** the binary `02_Days/Dec03_Blue/mod_check` is committed. Compile into `build/` (already ignored) instead, as done for `Dec05_Blue/leftover.cpp`. Knowledge report `% 0` row now says the note isn't in `mod_check.cpp` yet; add the comment when convenient. `claude_progress_notes.md` and `README.md` status lines stop at Dec 1.
+- **Folders renamed (Dec 5):** day folders are now `MonDD_Color` (`Dec01_Blue`, `Dec02_Orange`, `Dec03_Blue`, `Dec05_Blue`). Git will show the old names as deleted; commit the rename.
+- Dec 12 (Ch. 14): Boost needs `-I/opt/homebrew/include` or CMake config.
