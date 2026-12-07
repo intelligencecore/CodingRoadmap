@@ -36,7 +36,7 @@
 <body>
 
 <h1>Knowledge Report: C++ &amp; Swift</h1>
-<p class="sub">Last updated: December 5, 2026 · After Bouras Ch. 5 (C++) · TSPL The Basics in progress (Swift) · Phase 1, Module 1 → 2</p>
+<p class="sub">Last updated: December 6, 2026 · After Bouras Ch. 5 (C++) · After the Swift level check (Dec 6) · Phase 1, Module 1 → 2</p>
 
 <h2>At a Glance</h2>
 <table>
@@ -44,8 +44,10 @@
   <tr><td>C++ Module 1: Setup, I/O</td><td class="ok">Solid</td><td><span class="bar"><span style="width:85%"></span></span>~85%</td></tr>
   <tr><td>C++ Module 2: Variables, Types, Operators</td><td class="warn">In progress</td><td><span class="bar"><span style="width:40%"></span></span>~40%</td></tr>
   <tr><td>C++ Modules 3–6</td><td class="bad">Not started</td><td><span class="bar"><span style="width:2%"></span></span>~0–5%</td></tr>
-  <tr><td>Swift Module 1: Setup, I/O</td><td class="warn">Just started</td><td><span class="bar sw"><span style="width:10%"></span></span>~10%</td></tr>
-  <tr><td>Swift Modules 2–7</td><td class="bad">Not started</td><td><span class="bar sw"><span style="width:0%"></span></span>0%</td></tr>
+  <tr><td>Swift Module 1: Setup, I/O</td><td class="warn">Good</td><td><span class="bar sw"><span style="width:70%"></span></span>~70%</td></tr>
+  <tr><td>Swift Module 2: Variables, Types, Operators</td><td class="warn">In progress</td><td><span class="bar sw"><span style="width:40%"></span></span>~40%</td></tr>
+  <tr><td>Swift Modules 3 and 7 (Decisions, Optionals)</td><td class="warn">Basics only</td><td><span class="bar sw"><span style="width:10%"></span></span>~10% each</td></tr>
+  <tr><td>Swift Modules 4–6</td><td class="bad">Not started</td><td><span class="bar sw"><span style="width:0%"></span></span>0%</td></tr>
 </table>
 
 <h2 class="cpp">🔵 C++ (Bouras 3rd Ed.)</h2>
@@ -92,7 +94,7 @@
 </table>
 
 <h2 class="swift">🟠 Swift (The Swift Programming Language, 6.2)</h2>
-<p class="sub">Chapters done: none · Book: TSPL (<code>04_Books/swift_book.epub</code>) · Next: The Basics on Fri Dec 4</p>
+<p class="sub">Chapters done: none yet · The Basics in progress: Constants and Variables, Comments, Semicolons (Dec 4) · Level check Dec 6: about 8.5/10 (<code>01_Assessments/swift/swift_assessment_2026-12-06.md</code>) · Next: Integers (Mon Dec 7)</p>
 <div class="curve" id="curve-swift"></div>
 
 <h3>What you know</h3>
@@ -102,16 +104,26 @@
   <tr><td><code>print()</code> is the output function; <code>println()</code> is from Swift 1 and was removed</td><td>Introduced Dec 2, not yet practiced</td></tr>
   <tr><td>Use the terminal, not Playgrounds, for programs that read input (<code>readLine()</code> gets no input in a Playground)</td><td>Introduced Dec 2</td></tr>
   <tr><td>Top-level code, no <code>main()</code>, no semicolons; string interpolation <code>"\(name)"</code></td><td>Used correctly in Diagnostic Q4</td></tr>
+  <tr><td><code>let</code> can't be reassigned, <code>var</code> can; a variable's type is fixed (<code>score = "ten"</code> won't compile)</td><td>Level check Q1</td></tr>
+  <tr><td>Type inference: <code>42</code> Int, <code>42.0</code> Double, <code>"42"</code> String, <code>true</code> Bool, <code>-7</code> Int</td><td>Level check Q2 (5/5)</td></tr>
+  <tr><td>Type annotations; a literal adapts to the annotation (<code>let x: Double = 5</code> is <code>5.0</code>); <code>let y: Int = 5.0</code> won't compile</td><td>Level check Q3 (4/4)</td></tr>
+  <tr><td><code>print</code> with several items puts a space between them; each <code>print</code> ends with a new line</td><td>Level check Q4 (new line after a hint)</td></tr>
+  <tr><td><code>readLine()</code> returns an optional; <code>?? "Guest"</code> is used only when the result is <code>nil</code></td><td>Level check Q5 (partial)</td></tr>
+  <tr><td>Semicolons only for several statements on one line; nested comments compile</td><td>Level check Q6 (4/4)</td></tr>
+  <tr><td>The whole file must compile before anything runs; assigning never declares (<code>cannot find 'total' in scope</code>)</td><td>Level check Q7</td></tr>
+  <tr><td>No automatic <code>Int</code>/<code>Double</code> mixing; convert with <code>Double(x)</code>; <code>7 / 2</code> is <code>3</code>, <code>7.0 / 2</code> is <code>3.5</code></td><td>Level check Q8–Q9 (before studying it)</td></tr>
+  <tr><td>Reads a simple <code>if</code>/<code>else</code>; Swift needs no parentheses around the condition</td><td>Level check Q10 (before studying it)</td></tr>
 </table>
 
 <h3>Weak spots</h3>
 <table>
   <tr><th>Issue</th><th>Status</th><th>Fix</th></tr>
-  <tr><td>First Swift program (<code>hello.swift</code>) not run yet</td><td class="bad">Open</td><td>Dec 4, task 1</td></tr>
-  <tr><td>Mixing in C++: <code>getline()</code> used in Swift</td><td class="bad">Open</td><td>Swift reads input with a different function. Fix it in Q4.</td></tr>
-  <tr><td>Imports: <code>import playground</code> doesn't exist</td><td class="bad">Open</td><td>Does the file need an import at all?</td></tr>
-  <tr><td>Why <code>print("A", "B")</code> prints <code>A B</code></td><td class="bad">Unanswered</td><td>Dec 4</td></tr>
-  <tr><td>The type error from <code>readLine()</code></td><td class="bad">Not reached</td><td>Dec 4: the main lesson of Q4</td></tr>
+  <tr><td>Pressing only Enter gives <code>""</code>, not <code>nil</code>, so <code>??</code> doesn't help (output <code>Hello, !</code>)</td><td class="bad">Needs review</td><td>Found Dec 4, missed again Dec 6. Say the difference out loud: "no answer" (<code>nil</code>) vs. "empty answer" (<code>""</code>).</td></tr>
+  <tr><td>Writing the optional type: knows "optional String", couldn't write <code>String?</code></td><td class="warn">Open</td><td>Every time you say "optional", write the <code>?</code>.</td></tr>
+  <tr><td>Exact output: <code>print</code> adds a new line (C++ <code>cout</code> doesn't); extra spaces</td><td class="warn">Fixed after a hint</td><td>Predict output one character at a time, in a code block.</td></tr>
+  <tr><td>Missing <code>=</code> in declarations (Q8; same slip in C++ 5.10)</td><td class="warn">Watch</td><td>Check the 4 parts: keyword/type, name, <code>=</code>, value.</td></tr>
+  <tr><td>Terminology: called integers "real numbers"; called an unassigned variable "empty"</td><td class="warn">Open</td><td>Integer = whole number, real = has a decimal. Reading an unassigned variable is a compile-time error.</td></tr>
+  <tr><td>Skipping the "why" (Q1 line A, asked twice)</td><td class="warn">Open</td><td>Every answer gets a reason.</td></tr>
 </table>
 
 <script>
@@ -129,7 +141,8 @@ const CURVES = {
     color: "#d9730d", modules: 7, label: "Swift Phase 1 completion",
     points: [
       { date: "2026-11-29", pct: 0, note: "Diagnostic" },
-      { date: "2026-12-02", pct: 1.4, note: "Setup" }
+      { date: "2026-12-02", pct: 1.4, note: "Setup" },
+      { date: "2026-12-06", pct: 18.6, note: "Level check" }
     ]
   }
 };

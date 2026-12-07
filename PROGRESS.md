@@ -5,7 +5,8 @@
 - **Active Module:** Module 1 → 2 (Bouras Ch. 1–6 / TSPL The Basics)
 - **Last Session:** Saturday, December 5, 2026, 🔵 Blue Day (C++). Finished Ch. 5 (5.9 8/8, 5.10 Ex. 1–3). Started Ch. 6: 6.1–6.2 output, 6.3 leftover `\n` trap seen by running `leftover.cpp`. Ended mid-6.3 (had to go to work).
 - **Resume Here (next Blue Day, Tue Dec 8):** fix `02_Days/Dec05_Blue/leftover.cpp` with the one-line `cin` fix from Bouras 6.3 (PDF page 104), run it with `21` and `Richie Marte` → 6.2 `\t` tab → 6.4 True/False + 6.5 Multiple Choice → Ch. 7–8. Behind plan by about 2 Blue Days: Ch. 7–8 (planned Dec 5) moves to Dec 8, and everything after shifts.
-- **Next Orange Day:** Monday, December 7, 2026 — start with the open P2 nested-comment test, then TSPL The Basics → Integers, Floating-Point Numbers, Type Safety and Type Inference
+- **Swift level check (Sun Dec 6, rest day):** about 8.5/10. Results in `01_Assessments/swift/swift_assessment_2026-12-06.md`. Swift Module 1 ~70%, Module 2 ~40%.
+- **Next Orange Day:** Monday, December 7, 2026 — start with the open P2 nested-comment test, then TSPL The Basics → Integers, Floating-Point Numbers, Type Safety and Type Inference. Warm-up first: write `String?` and explain why Enter-only prints `Hello, !` (missed again in the level check).
 
 ## Book Checkpoints
 - **🔵 C++ (*Bouras 3rd Ed.*):** Ch. 1–3 done (Dec 1). Ch. 4–5.7 read, 5.8 True/False done (Dec 3). **Ch. 5 done** (5.9 + 5.10 on Dec 5). Ch. 6.1–6.2 covered, 6.3 in progress. Next: finish 6.3 → 6.4–6.5 → Ch. 7.
