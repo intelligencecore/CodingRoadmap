@@ -3,10 +3,11 @@
 ## Current Status
 - **Active Phase:** Phase 1 — Programming Foundations
 - **Active Module:** Module 1 → 2 (Bouras Ch. 1–6 / TSPL The Basics)
-- **Last Session:** Saturday, December 5, 2026, 🔵 Blue Day (C++). Finished Ch. 5 (5.9 8/8, 5.10 Ex. 1–3). Started Ch. 6: 6.1–6.2 output, 6.3 leftover `\n` trap seen by running `leftover.cpp`. Ended mid-6.3 (had to go to work).
+- **Last Session:** Monday, December 7, 2026, 🟠 Orange Day (Swift). Short session: warm-up (`String?` ✅), then ran `02_Days/Dec07_Orange/empty_vs_nil.swift` and settled `""` vs `nil`. Ended before the `p2.swift` test and TSPL Integers.
+- **Last Blue Day:** Saturday, December 5. Finished Ch. 5 (5.9 8/8, 5.10 Ex. 1–3). Started Ch. 6: 6.1–6.2 output, 6.3 leftover `\n` trap seen by running `leftover.cpp`.
 - **Resume Here (next Blue Day, Tue Dec 8):** fix `02_Days/Dec05_Blue/leftover.cpp` with the one-line `cin` fix from Bouras 6.3 (PDF page 104), run it with `21` and `Richie Marte` → 6.2 `\t` tab → 6.4 True/False + 6.5 Multiple Choice → Ch. 7–8. Behind plan by about 2 Blue Days: Ch. 7–8 (planned Dec 5) moves to Dec 8, and everything after shifts.
 - **Swift level check (Sun Dec 6, rest day):** about 8.5/10. Results in `01_Assessments/swift/swift_assessment_2026-12-06.md`. Swift Module 1 ~70%, Module 2 ~40%.
-- **Next Orange Day:** Monday, December 7, 2026 — start with the open P2 nested-comment test, then TSPL The Basics → Integers, Floating-Point Numbers, Type Safety and Type Inference. Warm-up first: write `String?` and explain why Enter-only prints `Hello, !` (missed again in the level check).
+- **Next Orange Day (Wed Dec 9):** `p2.swift` test first (delete only the inner `/*`; Friday's prediction was "still compiles"; trace which `*/` closes which `/*`, then run and read the first `error:` line) → TSPL The Basics → Integers, Floating-Point Numbers, Type Safety and Type Inference. The plan's Dec 9 topics (Basic Operators, Numeric Type Conversion) shift back one Orange Day.
 
 ## Book Checkpoints
 - **🔵 C++ (*Bouras 3rd Ed.*):** Ch. 1–3 done (Dec 1). Ch. 4–5.7 read, 5.8 True/False done (Dec 3). **Ch. 5 done** (5.9 + 5.10 on Dec 5). Ch. 6.1–6.2 covered, 6.3 in progress. Next: finish 6.3 → 6.4–6.5 → Ch. 7.
@@ -23,6 +24,7 @@
 - [x] Static typing: `int age = "twenty-five";` and `char c = "w";` won't compile
 - [x] 6.1–6.2: `cout` adds no spaces or line breaks; one `\n` = next line, two in a row = blank line (predicted `Sum:11Done` / `Bye`)
 - [x] 6.3 trap observed: `cin >> age` leaves `\n`, so `getline` reads an empty string and never pauses (`[] is 21`). Also saw non-number input into `int` fail and set `age` to 0
+- [x] Swift `""` vs `nil` (Dec 7, by experiment): Enter → `Optional("")` → `Hello, !`; Control + D → `nil` → `Hello, Guest!`. Rule in his words: `??` uses the default only when the value is `nil`. Wrote `String?` from memory.
 - [x] Knowledge report updated after Ch. 5 (C++ curve point Dec 5 ≈ 21%); PDF rebuilt
 - [x] `%` remainder fixed (`4 % 10`, `3 % 7`, `15 % 7`, `10 % 4` correct)
 - [x] Swift Diagnostic Q4 (`01_Assessments/swift/swift_exercise_1.swift`): `readLine()` + `??` + `let`, verified with name / no input
@@ -31,6 +33,8 @@
 
 ## Roadblocks & Notes for Next Session
 - **Open (Mon Dec 7):** In `01_Assessments/swift/p2.swift`, delete only the inner `/*`. Prediction was "still compiles". Run it and read the first `error:` line.
+- **Type vs. value:** on Dec 7 answered "the value is a `String?`" (that's the type). Keep the two words separate: type = kind of box, value = what's inside.
+- **Next knowledge report update:** move the Swift weak spot "Enter gives `\"\"`, not `nil`" from Needs review to Fixed (Dec 7 experiment), and mark `String?` as written correctly.
 - **Swift `String` vs `String?`:** `readLine()` returns `String?`. Enter-only gives `""`, not `nil`, so `??` doesn't catch it (prints `Hello, !`). Fix needs `if` → Module 3 (Dec 16). Full optionals → Module 7.
 - **Declare vs assign:** deleting the `let` line left `name = ...` → "cannot find 'name' in scope". Assigning never creates.
 - **"Ignored" ≠ "doesn't compile":** compiled = normal output; not compiled = `error:` lines and nothing runs.
