@@ -3,14 +3,14 @@
 ## Current Status
 - **Active Phase:** Phase 1 — Programming Foundations
 - **Active Module:** Module 1 → 2 (Bouras Ch. 1–6 / TSPL The Basics)
-- **Last Session:** Monday, December 7, 2026, 🟠 Orange Day (Swift). Short session: warm-up (`String?` ✅), then ran `02_Days/Dec07_Orange/empty_vs_nil.swift` and settled `""` vs `nil`. Ended before the `p2.swift` test and TSPL Integers.
-- **Last Blue Day:** Saturday, December 5. Finished Ch. 5 (5.9 8/8, 5.10 Ex. 1–3). Started Ch. 6: 6.1–6.2 output, 6.3 leftover `\n` trap seen by running `leftover.cpp`.
-- **Resume Here (next Blue Day, Tue Dec 8):** fix `02_Days/Dec05_Blue/leftover.cpp` with the one-line `cin` fix from Bouras 6.3 (PDF page 104), run it with `21` and `Richie Marte` → 6.2 `\t` tab → 6.4 True/False + 6.5 Multiple Choice → Ch. 7–8. Behind plan by about 2 Blue Days: Ch. 7–8 (planned Dec 5) moves to Dec 8, and everything after shifts.
+- **Last Session:** Tuesday, December 8, 2026, 🔵 Blue Day (C++). Fixed the leftover `\n` bug with `std::cin.ignore(1, '\n');` (`02_Days/Dec08_Blue/getline_fix.cpp`, output `[Richie Marte] is 25`). Learned `ignore(1000, '\n')` for messy input. Started 6.2 `\t`: debugged `tabs.cpp` (3 bugs). Ended before the `table.cpp` exercise.
+- **Last Orange Day:** Monday, December 7, 2026. Short session: warm-up (`String?` ✅), then ran `02_Days/Dec07_Orange/empty_vs_nil.swift` and settled `""` vs `nil`. Ended before the `p2.swift` test and TSPL Integers.
+- **Resume Here (next Blue Day, Thu Dec 10):** `02_Days/Dec10_Blue/table.cpp`: 3-row table under `Day`, `Color`, `Language` using only `std::cout` and `\t` → 6.4 True/False + 6.5 Multiple Choice (finishes Ch. 6, update the knowledge report) → Ch. 7–8. Behind plan by about 3 Blue Days: Ch. 7–8 (planned Dec 5) now Dec 10, and everything after shifts.
 - **Swift level check (Sun Dec 6, rest day):** about 8.5/10. Results in `01_Assessments/swift/swift_assessment_2026-12-06.md`. Swift Module 1 ~70%, Module 2 ~40%.
 - **Next Orange Day (Wed Dec 9):** `p2.swift` test first (delete only the inner `/*`; Friday's prediction was "still compiles"; trace which `*/` closes which `/*`, then run and read the first `error:` line) → TSPL The Basics → Integers, Floating-Point Numbers, Type Safety and Type Inference. The plan's Dec 9 topics (Basic Operators, Numeric Type Conversion) shift back one Orange Day.
 
 ## Book Checkpoints
-- **🔵 C++ (*Bouras 3rd Ed.*):** Ch. 1–3 done (Dec 1). Ch. 4–5.7 read, 5.8 True/False done (Dec 3). **Ch. 5 done** (5.9 + 5.10 on Dec 5). Ch. 6.1–6.2 covered, 6.3 in progress. Next: finish 6.3 → 6.4–6.5 → Ch. 7.
+- **🔵 C++ (*Bouras 3rd Ed.*):** Ch. 1–3 done (Dec 1). Ch. 4–5.7 read, 5.8 True/False done (Dec 3). **Ch. 5 done** (5.9 + 5.10 on Dec 5). Ch. 6.1 and 6.3 done (Dec 8), 6.2 `\t` started. Next: `table.cpp` → 6.4–6.5 → Ch. 7.
 - **🟠 Swift (*The Swift Programming Language, 6.2* — `04_Books/swift_book.epub`):** The Basics in progress — Constants and Variables ✅, Comments ✅, Semicolons ✅. Next: Integers.
 
 ## Completed Concepts & Exercises
@@ -25,6 +25,9 @@
 - [x] 6.1–6.2: `cout` adds no spaces or line breaks; one `\n` = next line, two in a row = blank line (predicted `Sum:11Done` / `Bye`)
 - [x] 6.3 trap observed: `cin >> age` leaves `\n`, so `getline` reads an empty string and never pauses (`[] is 21`). Also saw non-number input into `int` fail and set `age` to 0
 - [x] Swift `""` vs `nil` (Dec 7, by experiment): Enter → `Optional("")` → `Hello, !`; Control + D → `nil` → `Hello, Guest!`. Rule in his words: `??` uses the default only when the value is `nil`. Wrote `String?` from memory.
+- [x] 6.3 fix (Dec 8): found the two lines (`cin >> age` leaves `\n`, `getline` reads it) and put `std::cin.ignore(1, '\n');` between them. Rule: `cin >>` followed by `getline` needs `ignore` between them; `getline` before `cin >>` doesn't (`tabs.cpp`, answered correctly)
+- [x] `ignore(1, '\n')`: `1` = throw away at most 1 character, `'\n'` = stop once a `\n` is thrown away. With extra spaces before Enter, `ignore(1, ...)` isn't enough; `ignore(1000, '\n')` handles it (explained after he got stuck)
+- [x] Debugged `tabs.cpp`: missing `std::` on `cin`/`getline`, `int name` → `std::string` + `#include <string>`, `getline` into `int` → `cin >> age`, `\t` must be inside quotes. Output had the tab between name and "your age is:"
 - [x] Knowledge report updated after Ch. 5 (C++ curve point Dec 5 ≈ 21%); PDF rebuilt
 - [x] `%` remainder fixed (`4 % 10`, `3 % 7`, `15 % 7`, `10 % 4` correct)
 - [x] Swift Diagnostic Q4 (`01_Assessments/swift/swift_exercise_1.swift`): `readLine()` + `??` + `let`, verified with name / no input
@@ -33,6 +36,9 @@
 
 ## Roadblocks & Notes for Next Session
 - **Open (Mon Dec 7):** In `01_Assessments/swift/p2.swift`, delete only the inner `/*`. Prediction was "still compiles". Run it and read the first `error:` line.
+- **Compile errors (Dec 8):** read the first `error:` line. Pattern today: forgetting `std::` (`cin`, `getline`, `string`) and forgetting `#include <string>` (both `getline_fix.cpp` and `tabs.cpp`). Escape sequences like `\t` only work inside quotes.
+- **Still forgetting:** how to read an `int` (`std::cin >> age;`) had to be looked up in his own file. Final output lines should end with `\n`.
+- **Workflow:** `mkdir -p build &&` is needed in each new day folder (the linker error `open() failed ... build/...` means `build/` is missing). Optional shortcut `cpprun` was offered (add a function to `~/.zshrc`), not set up yet.
 - **Type vs. value:** on Dec 7 answered "the value is a `String?`" (that's the type). Keep the two words separate: type = kind of box, value = what's inside.
 - **Next knowledge report update:** move the Swift weak spot "Enter gives `\"\"`, not `nil`" from Needs review to Fixed (Dec 7 experiment), and mark `String?` as written correctly.
 - **Swift `String` vs `String?`:** `readLine()` returns `String?`. Enter-only gives `""`, not `nil`, so `??` doesn't catch it (prints `Hello, !`). Fix needs `if` → Module 3 (Dec 16). Full optionals → Module 7.
