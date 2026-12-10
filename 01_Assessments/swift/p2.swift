@@ -1,5 +1,5 @@
   /* outer
-     /* inner */
+   
      still a comment
   */
   let x = 5; let y = 10

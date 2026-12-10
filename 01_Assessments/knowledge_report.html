@@ -36,22 +36,22 @@
 <body>
 
 <h1>Knowledge Report: C++ &amp; Swift</h1>
-<p class="sub">Last updated: December 6, 2026 · After Bouras Ch. 5 (C++) · After the Swift level check (Dec 6) · Phase 1, Module 1 → 2</p>
+<p class="sub">Last updated: December 9, 2026 · Bouras Ch. 6 in progress (C++) · TSPL The Basics through Type Inference (Swift) · Phase 1, Module 1 → 2</p>
 
 <h2>At a Glance</h2>
 <table>
   <tr><th>Area</th><th>Level</th><th>Estimate</th></tr>
-  <tr><td>C++ Module 1: Setup, I/O</td><td class="ok">Solid</td><td><span class="bar"><span style="width:85%"></span></span>~85%</td></tr>
+  <tr><td>C++ Module 1: Setup, I/O</td><td class="ok">Solid</td><td><span class="bar"><span style="width:90%"></span></span>~90%</td></tr>
   <tr><td>C++ Module 2: Variables, Types, Operators</td><td class="warn">In progress</td><td><span class="bar"><span style="width:40%"></span></span>~40%</td></tr>
   <tr><td>C++ Modules 3–6</td><td class="bad">Not started</td><td><span class="bar"><span style="width:2%"></span></span>~0–5%</td></tr>
-  <tr><td>Swift Module 1: Setup, I/O</td><td class="warn">Good</td><td><span class="bar sw"><span style="width:70%"></span></span>~70%</td></tr>
-  <tr><td>Swift Module 2: Variables, Types, Operators</td><td class="warn">In progress</td><td><span class="bar sw"><span style="width:40%"></span></span>~40%</td></tr>
+  <tr><td>Swift Module 1: Setup, I/O</td><td class="ok">Good</td><td><span class="bar sw"><span style="width:75%"></span></span>~75%</td></tr>
+  <tr><td>Swift Module 2: Variables, Types, Operators</td><td class="warn">In progress</td><td><span class="bar sw"><span style="width:50%"></span></span>~50%</td></tr>
   <tr><td>Swift Modules 3 and 7 (Decisions, Optionals)</td><td class="warn">Basics only</td><td><span class="bar sw"><span style="width:10%"></span></span>~10% each</td></tr>
   <tr><td>Swift Modules 4–6</td><td class="bad">Not started</td><td><span class="bar sw"><span style="width:0%"></span></span>0%</td></tr>
 </table>
 
 <h2 class="cpp">🔵 C++ (Bouras 3rd Ed.)</h2>
-<p class="sub">Chapters done: 1–3 (Dec 1) · 4 read · 5 done: 5.8 (Dec 3), 5.9–5.10 (Dec 5) · Next: Ch. 6 → Ch. 7–8</p>
+<p class="sub">Chapters done: 1–3 (Dec 1) · 4 read · 5 done: 5.8 (Dec 3), 5.9–5.10 (Dec 5) · 6.1 and 6.3 done, 6.2 started (Dec 8) · Next: <code>table.cpp</code> → 6.4–6.5 → Ch. 7–8</p>
 <div class="curve" id="curve-cpp"></div>
 
 <h3>What you know</h3>
@@ -78,6 +78,9 @@
   <tr><td><code>-</code> isn't allowed in names because the compiler reads it as subtraction</td><td>5.9: Q7</td></tr>
   <tr><td>Choosing a type from a description; digit labels (phone number, SSN) are strings because you never do math with them</td><td>5.10 Ex. 2 (4/4), Ex. 3</td></tr>
   <tr><td>Declaration syntax <code>type name = value;</code>; C++ is case-sensitive (<code>std::string</code>, not <code>std::String</code>)</td><td>5.10 Ex. 3 (both fixed after a hint)</td></tr>
+  <tr><td><code>cout</code> adds nothing on its own: no spaces, no line breaks; one <code>\n</code> = next line, two = a blank line</td><td>Dec 5 prediction (<code>Sum:11Done</code>)</td></tr>
+  <tr><td><code>cin &gt;&gt;</code> leaves the Enter <code>\n</code>; a <code>getline</code> after it reads nothing. Fix: <code>std::cin.ignore(1, '\n');</code> between them (<code>1000</code> for messy input). <code>getline</code> before <code>cin &gt;&gt;</code> needs no fix</td><td><code>leftover.cpp</code> (bug seen), <code>getline_fix.cpp</code> (fixed), <code>tabs.cpp</code> question</td></tr>
+  <tr><td><code>\t</code> lines text up at tab stops; escape sequences only work inside quotes</td><td><code>tabs.cpp</code> output (after fixing <code>name\t</code>)</td></tr>
 </table>
 
 <h3>Weak spots</h3>
@@ -90,11 +93,13 @@
   <tr><td>Integer division, <code>cout</code> dropping <code>.0</code>, left-to-right <code>/ * %</code></td><td class="bad">Not learned</td><td>Ch. 7 (Sat Dec 5)</td></tr>
   <tr><td>Trace tables</td><td class="bad">Not learned</td><td>Redo Ch. 7 Ex. 7 with a trace table</td></tr>
   <tr><td>Skipping the "why": letter answers given without a reason (5.9 Q1, Q4, Q5)</td><td class="warn">Open</td><td>Every answer gets a reason. Explain why the wrong options are wrong, too.</td></tr>
+  <tr><td>Forgetting <code>std::</code> (<code>cin</code>, <code>getline</code>, <code>string</code>) and <code>#include &lt;string&gt;</code></td><td class="warn">Open</td><td>Both slips in <code>getline_fix.cpp</code> and <code>tabs.cpp</code> (Dec 8). Read the first <code>error:</code> line.</td></tr>
+  <tr><td>Reading an <code>int</code>: forgot <code>std::cin &gt;&gt; age;</code> and tried <code>getline</code></td><td class="warn">Open</td><td><code>getline</code> is for strings only.</td></tr>
   <tr><td>Code hygiene: indentation, comments that go out of date, consistent prompt style</td><td class="warn">Ongoing</td><td>Review each program before compiling</td></tr>
 </table>
 
 <h2 class="swift">🟠 Swift (The Swift Programming Language, 6.2)</h2>
-<p class="sub">Chapters done: none yet · The Basics in progress: Constants and Variables, Comments, Semicolons (Dec 4) · Level check Dec 6: about 8.5/10 (<code>01_Assessments/swift/swift_assessment_2026-12-06.md</code>) · Next: Integers (Mon Dec 7)</p>
+<p class="sub">Chapters done: none yet · The Basics in progress: Constants and Variables, Comments, Semicolons (Dec 4); Integers, Floating-Point Numbers, Type Safety and Type Inference (Dec 9) · Level check Dec 6: about 8.5/10 (<code>01_Assessments/swift/swift_assessment_2026-12-06.md</code>) · Next: Numeric Literals (Fri Dec 11)</p>
 <div class="curve" id="curve-swift"></div>
 
 <h3>What you know</h3>
@@ -113,16 +118,22 @@
   <tr><td>The whole file must compile before anything runs; assigning never declares (<code>cannot find 'total' in scope</code>)</td><td>Level check Q7</td></tr>
   <tr><td>No automatic <code>Int</code>/<code>Double</code> mixing; convert with <code>Double(x)</code>; <code>7 / 2</code> is <code>3</code>, <code>7.0 / 2</code> is <code>3.5</code></td><td>Level check Q8–Q9 (before studying it)</td></tr>
   <tr><td>Reads a simple <code>if</code>/<code>else</code>; Swift needs no parentheses around the condition</td><td>Level check Q10 (before studying it)</td></tr>
+  <tr><td><code>readLine()</code>: Enter gives <code>Optional("")</code>, Control + D gives <code>nil</code>; <code>??</code> uses the default only for <code>nil</code></td><td><code>empty_vs_nil.swift</code>, 3 runs (Dec 7)</td></tr>
+  <tr><td>Each <code>/*</code> needs its own <code>*/</code>; removing one ends the comment early and the rest becomes code</td><td><code>p2.swift</code>, predicted then confirmed (Dec 9)</td></tr>
+  <tr><td>Integer sizes: <code>Int8</code> −128…127, <code>UInt8</code> 0…255; unsigned = no negatives; prefer <code>Int</code></td><td>Dec 9 check (fixed wording after hints)</td></tr>
+  <tr><td><code>Double</code> (~15 digits) over <code>Float</code> (~6); <code>Float</code> silently rounds cents in <code>1234567.89</code></td><td>Dec 9 check</td></tr>
+  <tr><td>Literals adapt to the expression (<code>3 + 0.14159</code> is <code>Double</code>); variables keep their type</td><td>Dec 9 check</td></tr>
 </table>
 
 <h3>Weak spots</h3>
 <table>
   <tr><th>Issue</th><th>Status</th><th>Fix</th></tr>
-  <tr><td>Pressing only Enter gives <code>""</code>, not <code>nil</code>, so <code>??</code> doesn't help (output <code>Hello, !</code>)</td><td class="bad">Needs review</td><td>Found Dec 4, missed again Dec 6. Say the difference out loud: "no answer" (<code>nil</code>) vs. "empty answer" (<code>""</code>).</td></tr>
-  <tr><td>Writing the optional type: knows "optional String", couldn't write <code>String?</code></td><td class="warn">Open</td><td>Every time you say "optional", write the <code>?</code>.</td></tr>
+  <tr><td>Pressing only Enter gives <code>""</code>, not <code>nil</code>, so <code>??</code> doesn't help (output <code>Hello, !</code>)</td><td class="ok">Fixed (Dec 7)</td><td>Settled by running <code>empty_vs_nil.swift</code>: <code>Optional("")</code> vs. <code>nil</code>.</td></tr>
+  <tr><td>Writing the optional type: knows "optional String", couldn't write <code>String?</code></td><td class="ok">Fixed (Dec 7)</td><td>Wrote <code>String?</code> from memory.</td></tr>
   <tr><td>Exact output: <code>print</code> adds a new line (C++ <code>cout</code> doesn't); extra spaces</td><td class="warn">Fixed after a hint</td><td>Predict output one character at a time, in a code block.</td></tr>
   <tr><td>Missing <code>=</code> in declarations (Q8; same slip in C++ 5.10)</td><td class="warn">Watch</td><td>Check the 4 parts: keyword/type, name, <code>=</code>, value.</td></tr>
   <tr><td>Terminology: called integers "real numbers"; called an unassigned variable "empty"</td><td class="warn">Open</td><td>Integer = whole number, real = has a decimal. Reading an unassigned variable is a compile-time error.</td></tr>
+  <tr><td>Exact wording: "<code>Int8</code> cannot be negative", "Apple recommends <code>UInt</code>", "32 digits" for <code>Float</code>, "the value is a <code>String?</code>" (type, not value)</td><td class="warn">Open</td><td>Right idea, wrong words. Reread each answer before sending.</td></tr>
   <tr><td>Skipping the "why" (Q1 line A, asked twice)</td><td class="warn">Open</td><td>Every answer gets a reason.</td></tr>
 </table>
 
@@ -134,7 +145,8 @@ const CURVES = {
       { date: "2026-11-29", pct: 1.7, note: "Diagnostic" },
       { date: "2026-12-01", pct: 9.2, note: "Ch. 1–3" },
       { date: "2026-12-03", pct: 20.0, note: "Ch. 4–5.8" },
-      { date: "2026-12-05", pct: 20.8, note: "Ch. 5" }
+      { date: "2026-12-05", pct: 20.8, note: "Ch. 5" },
+      { date: "2026-12-08", pct: 21.7, note: "Ch. 6.3" }
     ]
   },
   swift: {
@@ -142,7 +154,8 @@ const CURVES = {
     points: [
       { date: "2026-11-29", pct: 0, note: "Diagnostic" },
       { date: "2026-12-02", pct: 1.4, note: "Setup" },
-      { date: "2026-12-06", pct: 18.6, note: "Level check" }
+      { date: "2026-12-06", pct: 18.6, note: "Level check" },
+      { date: "2026-12-09", pct: 20.7, note: "Integers–Inference" }
     ]
   }
 };

@@ -3,15 +3,15 @@
 ## Current Status
 - **Active Phase:** Phase 1 — Programming Foundations
 - **Active Module:** Module 1 → 2 (Bouras Ch. 1–6 / TSPL The Basics)
-- **Last Session:** Tuesday, December 8, 2026, 🔵 Blue Day (C++). Fixed the leftover `\n` bug with `std::cin.ignore(1, '\n');` (`02_Days/Dec08_Blue/getline_fix.cpp`, output `[Richie Marte] is 25`). Learned `ignore(1000, '\n')` for messy input. Started 6.2 `\t`: debugged `tabs.cpp` (3 bugs). Ended before the `table.cpp` exercise.
-- **Last Orange Day:** Monday, December 7, 2026. Short session: warm-up (`String?` ✅), then ran `02_Days/Dec07_Orange/empty_vs_nil.swift` and settled `""` vs `nil`. Ended before the `p2.swift` test and TSPL Integers.
+- **Last Session:** Wednesday, December 9, 2026, 🟠 Orange Day (Swift). `p2.swift` test done (predicted and confirmed the compile error). TSPL The Basics: Integers ✅, Floating-Point Numbers ✅, Type Safety and Type Inference ✅. Notes in `02_Days/Dec09_Orange/notes.md`.
+- **Last Blue Day:** Tuesday, December 8, 2026. Fixed the leftover `\n` bug with `std::cin.ignore(1, '\n');` (`02_Days/Dec08_Blue/getline_fix.cpp`, output `[Richie Marte] is 25`). Learned `ignore(1000, '\n')` for messy input. Started 6.2 `\t`: debugged `tabs.cpp` (3 bugs). Ended before the `table.cpp` exercise.
 - **Resume Here (next Blue Day, Thu Dec 10):** `02_Days/Dec10_Blue/table.cpp`: 3-row table under `Day`, `Color`, `Language` using only `std::cout` and `\t` → 6.4 True/False + 6.5 Multiple Choice (finishes Ch. 6, update the knowledge report) → Ch. 7–8. Behind plan by about 3 Blue Days: Ch. 7–8 (planned Dec 5) now Dec 10, and everything after shifts.
 - **Swift level check (Sun Dec 6, rest day):** about 8.5/10. Results in `01_Assessments/swift/swift_assessment_2026-12-06.md`. Swift Module 1 ~70%, Module 2 ~40%.
-- **Next Orange Day (Wed Dec 9):** `p2.swift` test first (delete only the inner `/*`; Friday's prediction was "still compiles"; trace which `*/` closes which `/*`, then run and read the first `error:` line) → TSPL The Basics → Integers, Floating-Point Numbers, Type Safety and Type Inference. The plan's Dec 9 topics (Basic Operators, Numeric Type Conversion) shift back one Orange Day.
+- **Next Orange Day (Fri Dec 11):** TSPL The Basics → Numeric Literals → Numeric Type Conversion (then Basic Operators: Assignment, Arithmetic, Compound Assignment, which the plan had for Dec 9). Warm-up: literals adapt, variables don't (`3 + 0.14159` vs `apples * price`).
 
 ## Book Checkpoints
 - **🔵 C++ (*Bouras 3rd Ed.*):** Ch. 1–3 done (Dec 1). Ch. 4–5.7 read, 5.8 True/False done (Dec 3). **Ch. 5 done** (5.9 + 5.10 on Dec 5). Ch. 6.1 and 6.3 done (Dec 8), 6.2 `\t` started. Next: `table.cpp` → 6.4–6.5 → Ch. 7.
-- **🟠 Swift (*The Swift Programming Language, 6.2* — `04_Books/swift_book.epub`):** The Basics in progress — Constants and Variables ✅, Comments ✅, Semicolons ✅. Next: Integers.
+- **🟠 Swift (*The Swift Programming Language, 6.2* — `04_Books/swift_book.epub`):** The Basics in progress — Constants and Variables ✅, Comments ✅, Semicolons ✅, Integers ✅, Floating-Point Numbers ✅, Type Safety and Type Inference ✅ (Dec 9). Next: Numeric Literals.
 
 ## Completed Concepts & Exercises
 - [x] C++ compiler & console environment set up (CLion → Apple clang 21.0.0, CMake 4.4.2 + Ninja, LLDB 21.1.7)
@@ -28,6 +28,10 @@
 - [x] 6.3 fix (Dec 8): found the two lines (`cin >> age` leaves `\n`, `getline` reads it) and put `std::cin.ignore(1, '\n');` between them. Rule: `cin >>` followed by `getline` needs `ignore` between them; `getline` before `cin >>` doesn't (`tabs.cpp`, answered correctly)
 - [x] `ignore(1, '\n')`: `1` = throw away at most 1 character, `'\n'` = stop once a `\n` is thrown away. With extra spaces before Enter, `ignore(1, ...)` isn't enough; `ignore(1000, '\n')` handles it (explained after he got stuck)
 - [x] Debugged `tabs.cpp`: missing `std::` on `cin`/`getline`, `int name` → `std::string` + `#include <string>`, `getline` into `int` → `cin >> age`, `\t` must be inside quotes. Output had the tab between name and "your age is:"
+- [x] Swift `p2.swift` test (Dec 9): deleting the inner `/*` makes the first `*/` close the comment, so `still a comment` becomes code → error "expressions are not allowed at the top level". Predicted correctly before running
+- [x] TSPL Integers (Dec 9): sized types (`Int8` −128…127, `UInt8` 0…255), signed vs unsigned, `.min`/`.max`; prefer `Int` (no conversions, no crash when subtraction goes below 0 on `UInt`)
+- [x] TSPL Floating-Point (Dec 9): `Double` (~15 digits) over `Float` (~6 digits); `Float` would silently round cents in `1234567.89`; even `Double` isn't used for money in real apps (`Decimal` or `Int` cents)
+- [x] TSPL Type Safety and Type Inference (Dec 9): literals adapt to the expression (`3 + 0.14159` is `Double`); variables keep their type (`apples * price` needs `Double(apples)`)
 - [x] Knowledge report updated after Ch. 5 (C++ curve point Dec 5 ≈ 21%); PDF rebuilt
 - [x] `%` remainder fixed (`4 % 10`, `3 % 7`, `15 % 7`, `10 % 4` correct)
 - [x] Swift Diagnostic Q4 (`01_Assessments/swift/swift_exercise_1.swift`): `readLine()` + `??` + `let`, verified with name / no input
@@ -39,6 +43,9 @@
 - **Compile errors (Dec 8):** read the first `error:` line. Pattern today: forgetting `std::` (`cin`, `getline`, `string`) and forgetting `#include <string>` (both `getline_fix.cpp` and `tabs.cpp`). Escape sequences like `\t` only work inside quotes.
 - **Still forgetting:** how to read an `int` (`std::cin >> age;`) had to be looked up in his own file. Final output lines should end with `\n`.
 - **Workflow:** `mkdir -p build &&` is needed in each new day folder (the linker error `open() failed ... build/...` means `build/` is missing). Optional shortcut `cpprun` was offered (add a function to `~/.zshrc`), not set up yet.
+- **Swift slips (Dec 9):** said `Int8` "cannot be negative" (it can, range is −128…127); wrote "Apple recommends `UInt`" (it's `Int`); said "32 digits" for `Float` (32 bits); thought a too-big value in `Float` overflows and crashes (it loses precision silently). Watch exact wording.
+- **Ahead-of-plan reading (Dec 9):** read about Swift classes on his own. Understood classes are reference types (two variables can point to the same object; structs are copied) and that `override` is required to replace an inherited method. Also read TSPL "A Swift Tour" pages 19–20 (passing functions as values, closures with `in`, `$0`/`$1`, `map`, `sorted`, a first `class`). Revisit in Module 7.
+- **`p2.swift` now:** line 2 was cleared entirely, so the file is one comment spanning lines 1–4 and compiles again. Fine as is.
 - **Type vs. value:** on Dec 7 answered "the value is a `String?`" (that's the type). Keep the two words separate: type = kind of box, value = what's inside.
 - **Next knowledge report update:** move the Swift weak spot "Enter gives `\"\"`, not `nil`" from Needs review to Fixed (Dec 7 experiment), and mark `String?` as written correctly.
 - **Swift `String` vs `String?`:** `readLine()` returns `String?`. Enter-only gives `""`, not `nil`, so `??` doesn't catch it (prints `Hello, !`). Fix needs `if` → Module 3 (Dec 16). Full optionals → Module 7.
