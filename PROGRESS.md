@@ -2,15 +2,15 @@
 
 ## Current Status
 - **Active Phase:** Phase 1 — Programming Foundations
-- **Active Module:** Module 1 → 2 (Bouras Ch. 1–6 / TSPL The Basics)
-- **Last Session:** Wednesday, December 9, 2026, 🟠 Orange Day (Swift). `p2.swift` test done (predicted and confirmed the compile error). TSPL The Basics: Integers ✅, Floating-Point Numbers ✅, Type Safety and Type Inference ✅. Notes in `02_Days/Dec09_Orange/notes.md`.
-- **Last Blue Day:** Tuesday, December 8, 2026. Fixed the leftover `\n` bug with `std::cin.ignore(1, '\n');` (`02_Days/Dec08_Blue/getline_fix.cpp`, output `[Richie Marte] is 25`). Learned `ignore(1000, '\n')` for messy input. Started 6.2 `\t`: debugged `tabs.cpp` (3 bugs). Ended before the `table.cpp` exercise.
-- **Resume Here (next Blue Day, Thu Dec 10):** `02_Days/Dec10_Blue/table.cpp`: 3-row table under `Day`, `Color`, `Language` using only `std::cout` and `\t` → 6.4 True/False + 6.5 Multiple Choice (finishes Ch. 6, update the knowledge report) → Ch. 7–8. Behind plan by about 3 Blue Days: Ch. 7–8 (planned Dec 5) now Dec 10, and everything after shifts.
+- **Active Module:** C++ Module 1 done (Bouras Ch. 1–6, Dec 10) → Module 2 (Ch. 7–14) / Swift: TSPL The Basics
+- **Last Session:** Thursday, December 10, 2026, 🔵 Blue Day (C++). `table.cpp` with `\t` (correct first try). Bouras 6.4 True/False 5/5 (Q1 guided) and 6.5 Multiple Choice 4/4 (Q1, Q4 guided). **Ch. 6 finished, C++ Module 1 complete.** Knowledge report and PDF updated. Notes in `02_Days/Dec10_Blue/notes.md`.
+- **Last Orange Day:** Wednesday, December 9, 2026. `p2.swift` test, TSPL Integers, Floating-Point Numbers, Type Safety and Type Inference.
+- **Resume Here (next Blue Day, Sat Dec 12):** Bouras Ch. 7 (Operators) → Ch. 8 (Trace Tables), skip Ch. 9 (Visual Studio). Still on the list from Ch. 7: integer division, `cout` dropping `.0`, left-to-right `/ * %`, and redoing Ch. 7 Ex. 7 with a trace table. Behind plan by about 3 Blue Days (Ch. 7–8 were planned for Dec 5; plan had Ch. 14 for Dec 12).
 - **Swift level check (Sun Dec 6, rest day):** about 8.5/10. Results in `01_Assessments/swift/swift_assessment_2026-12-06.md`. Swift Module 1 ~70%, Module 2 ~40%.
 - **Next Orange Day (Fri Dec 11):** TSPL The Basics → Numeric Literals → Numeric Type Conversion (then Basic Operators: Assignment, Arithmetic, Compound Assignment, which the plan had for Dec 9). Warm-up: literals adapt, variables don't (`3 + 0.14159` vs `apples * price`).
 
 ## Book Checkpoints
-- **🔵 C++ (*Bouras 3rd Ed.*):** Ch. 1–3 done (Dec 1). Ch. 4–5.7 read, 5.8 True/False done (Dec 3). **Ch. 5 done** (5.9 + 5.10 on Dec 5). Ch. 6.1 and 6.3 done (Dec 8), 6.2 `\t` started. Next: `table.cpp` → 6.4–6.5 → Ch. 7.
+- **🔵 C++ (*Bouras 3rd Ed.*):** Ch. 1–3 done (Dec 1). Ch. 4–5.7 read, 5.8 True/False done (Dec 3). **Ch. 5 done** (5.9 + 5.10 on Dec 5). **Ch. 6 done** (6.1, 6.3 on Dec 8; 6.2, 6.4, 6.5 on Dec 10). Next: Ch. 7 → Ch. 8.
 - **🟠 Swift (*The Swift Programming Language, 6.2* — `04_Books/swift_book.epub`):** The Basics in progress — Constants and Variables ✅, Comments ✅, Semicolons ✅, Integers ✅, Floating-Point Numbers ✅, Type Safety and Type Inference ✅ (Dec 9). Next: Numeric Literals.
 
 ## Completed Concepts & Exercises
@@ -32,7 +32,10 @@
 - [x] TSPL Integers (Dec 9): sized types (`Int8` −128…127, `UInt8` 0…255), signed vs unsigned, `.min`/`.max`; prefer `Int` (no conversions, no crash when subtraction goes below 0 on `UInt`)
 - [x] TSPL Floating-Point (Dec 9): `Double` (~15 digits) over `Float` (~6 digits); `Float` would silently round cents in `1234567.89`; even `Double` isn't used for money in real apps (`Decimal` or `Int` cents)
 - [x] TSPL Type Safety and Type Inference (Dec 9): literals adapt to the expression (`3 + 0.14159` is `Double`); variables keep their type (`apples * price` needs `Double(apples)`)
-- [x] Knowledge report updated after Ch. 5 (C++ curve point Dec 5 ≈ 21%); PDF rebuilt
+- [x] `table.cpp` (Dec 10): aligned table with `\t`, correct `#include`, `std::`, and `\n` on every line on the first try
+- [x] Bouras 6.4 (Dec 10): `cin` is **not** a reserved word (library tool, needs `std::`; guided); `cout` shows text or variables; `cin` pauses the program; `cin >> a >> b` reads two values; a prompt is recommended but not required
+- [x] Bouras 6.5 (Dec 10): `cout << hello` prints the variable (guided), `cout << "HELLO"` prints the text, `"Hello\nHermes"` prints two lines, `cin >> data1data2` is one valid variable name (guided, confirmed by compiling)
+- [x] Knowledge report updated after Ch. 5 and Ch. 6 (C++ curve point Dec 5 ≈ 21%); PDF rebuilt
 - [x] `%` remainder fixed (`4 % 10`, `3 % 7`, `15 % 7`, `10 % 4` correct)
 - [x] Swift Diagnostic Q4 (`01_Assessments/swift/swift_exercise_1.swift`): `readLine()` + `??` + `let`, verified with name / no input
 - [x] Swift `let` vs `var`, type inference (`10` → Int, `10.0` → Double, `"10"` → String), type annotations
@@ -46,6 +49,8 @@
 - **Swift slips (Dec 9):** said `Int8` "cannot be negative" (it can, range is −128…127); wrote "Apple recommends `UInt`" (it's `Int`); said "32 digits" for `Float` (32 bits); thought a too-big value in `Float` overflows and crashes (it loses precision silently). Watch exact wording.
 - **Ahead-of-plan reading (Dec 9):** read about Swift classes on his own. Understood classes are reference types (two variables can point to the same object; structs are copied) and that `override` is required to replace an inherited method. Also read TSPL "A Swift Tour" pages 19–20 (passing functions as values, closures with `in`, `$0`/`$1`, `map`, `sorted`, a first `class`). Revisit in Module 7.
 - **`p2.swift` now:** line 2 was cleared entirely, so the file is one comment spanning lines 1–4 and compiles again. Fine as is.
+- **Reserved words vs. library (Dec 10):** thought `cin` was a reserved word and put `int`/`double` in the library group. Test: if it needs `std::` or an `#include`, it's not a reserved word.
+- **Still skipping reasons:** 6.5 Q1 and Q2 had letters only. 6.5 Q3 had a reason without being asked; keep that up.
 - **Type vs. value:** on Dec 7 answered "the value is a `String?`" (that's the type). Keep the two words separate: type = kind of box, value = what's inside.
 - **Next knowledge report update:** move the Swift weak spot "Enter gives `\"\"`, not `nil`" from Needs review to Fixed (Dec 7 experiment), and mark `String?` as written correctly.
 - **Swift `String` vs `String?`:** `readLine()` returns `String?`. Enter-only gives `""`, not `nil`, so `??` doesn't catch it (prints `Hello, !`). Fix needs `if` → Module 3 (Dec 16). Full optionals → Module 7.
