@@ -3,11 +3,11 @@
 ## Current Status
 - **Active Phase:** Phase 1 — Programming Foundations
 - **Active Module:** C++ Module 1 done (Bouras Ch. 1–6, Dec 10) → Module 2 (Ch. 7–14) / Swift: TSPL The Basics
-- **Last Session:** Thursday, December 10, 2026, 🔵 Blue Day (C++). `table.cpp` with `\t` (correct first try). Bouras 6.4 True/False 5/5 (Q1 guided) and 6.5 Multiple Choice 4/4 (Q1, Q4 guided). **Ch. 6 finished, C++ Module 1 complete.** Knowledge report and PDF updated. Notes in `02_Days/Dec10_Blue/notes.md`.
-- **Last Orange Day:** Wednesday, December 9, 2026. `p2.swift` test, TSPL Integers, Floating-Point Numbers, Type Safety and Type Inference.
+- **Last Session:** Friday, December 11, 2026, 🟠 Orange Day (Swift). Short session: warm-up only. Lines B (`b + c` won't compile) and C (`Double(b) + c` compiles) correct. Line A wrong: said `3 + 0.5` won't compile, but literals adapt, so it compiles as `Double` (open question: fill in "literals ___, variables ___"). Ended before Numeric Literals.
+- **Last Blue Day:** Thursday, December 10, 2026. `table.cpp` with `\t` (correct first try). Bouras 6.4 True/False 5/5 (Q1 guided) and 6.5 Multiple Choice 4/4 (Q1, Q4 guided). **Ch. 6 finished, C++ Module 1 complete.** Knowledge report and PDF updated. Notes in `02_Days/Dec10_Blue/notes.md`.
 - **Resume Here (next Blue Day, Sat Dec 12):** Bouras Ch. 7 (Operators) → Ch. 8 (Trace Tables), skip Ch. 9 (Visual Studio). Still on the list from Ch. 7: integer division, `cout` dropping `.0`, left-to-right `/ * %`, and redoing Ch. 7 Ex. 7 with a trace table. Behind plan by about 3 Blue Days (Ch. 7–8 were planned for Dec 5; plan had Ch. 14 for Dec 12).
 - **Swift level check (Sun Dec 6, rest day):** about 8.5/10. Results in `01_Assessments/swift/swift_assessment_2026-12-06.md`. Swift Module 1 ~70%, Module 2 ~40%.
-- **Next Orange Day (Fri Dec 11):** TSPL The Basics → Numeric Literals → Numeric Type Conversion (then Basic Operators: Assignment, Arithmetic, Compound Assignment, which the plan had for Dec 9). Warm-up: literals adapt, variables don't (`3 + 0.14159` vs `apples * price`).
+- **Next Orange Day (Mon Dec 14):** finish the warm-up first: explain why `let a = 3 + 0.5` compiles but `let d = b + c` doesn't ("literals ___, variables ___"). Then TSPL The Basics → Numeric Literals → Numeric Type Conversion → Basic Operators (Assignment, Arithmetic, Compound Assignment).
 
 ## Book Checkpoints
 - **🔵 C++ (*Bouras 3rd Ed.*):** Ch. 1–3 done (Dec 1). Ch. 4–5.7 read, 5.8 True/False done (Dec 3). **Ch. 5 done** (5.9 + 5.10 on Dec 5). **Ch. 6 done** (6.1, 6.3 on Dec 8; 6.2, 6.4, 6.5 on Dec 10). Next: Ch. 7 → Ch. 8.
