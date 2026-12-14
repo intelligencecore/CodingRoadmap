@@ -3,14 +3,14 @@
 ## Current Status
 - **Active Phase:** Phase 1 — Programming Foundations
 - **Active Module:** C++ Module 1 done (Bouras Ch. 1–6, Dec 10) → Module 2 (Ch. 7–14) / Swift: TSPL The Basics
-- **Last Session:** Friday, December 11, 2026, 🟠 Orange Day (Swift). Short session: warm-up only. Lines B (`b + c` won't compile) and C (`Double(b) + c` compiles) correct. Line A wrong: said `3 + 0.5` won't compile, but literals adapt, so it compiles as `Double` (open question: fill in "literals ___, variables ___"). Ended before Numeric Literals.
-- **Last Blue Day:** Thursday, December 10, 2026. `table.cpp` with `\t` (correct first try). Bouras 6.4 True/False 5/5 (Q1 guided) and 6.5 Multiple Choice 4/4 (Q1, Q4 guided). **Ch. 6 finished, C++ Module 1 complete.** Knowledge report and PDF updated. Notes in `02_Days/Dec10_Blue/notes.md`.
-- **Resume Here (next Blue Day, Sat Dec 12):** Bouras Ch. 7 (Operators) → Ch. 8 (Trace Tables), skip Ch. 9 (Visual Studio). Still on the list from Ch. 7: integer division, `cout` dropping `.0`, left-to-right `/ * %`, and redoing Ch. 7 Ex. 7 with a trace table. Behind plan by about 3 Blue Days (Ch. 7–8 were planned for Dec 5; plan had Ch. 14 for Dec 12).
+- **Last Session:** Saturday, December 12, 2026, 🔵 Blue Day (C++). Bouras Ch. 7: 7.1 assignment ✅, 7.2 arithmetic + integer division ✅ (saw `double b = 9 / 2;` print `4` in `02_Days/Dec12_Blue/division.cpp`), 7.3 precedence ✅ (after writing every step), 7.4 compound assignment ✅ (trace table 6/6). 7.5 `++`/`--` in progress. Notes in `02_Days/Dec12_Blue/notes.md`.
+- **Last Orange Day:** Sunday, December 13, 2026 (was a rest day; Richie chose Swift, so the rotation shifted: Mon Dec 14 = Blue, Tue Dec 15 = Orange). Finished the literals-vs-variables warm-up: `price * 3` compiles (literal adapts), `n * 2.5` doesn't (2.5 can't become an Int), `n * r` doesn't; fix `Double(n) * 2.5`. Also read A Swift Tour pp. 22–23 (protocols, `mutating`, extensions, error handling). Notes in `02_Days/Dec13_Orange/notes.md`.
+- **Resume Here (next Blue Day, Mon Dec 14):** finish the 7.5 trace (`int x = 3; int y = x++; int z = ++x;`): line 2 = x 4, y 3 (his steps were right but the table didn't match); do line 3 starting from x = 4 → 7.6 String Operators → 7.7 True/False + 7.8 Multiple Choice → 7.9 Review Exercises (redo Ex. 7 with a trace table) → Ch. 8. Behind plan by about 3–4 Blue Days.
 - **Swift level check (Sun Dec 6, rest day):** about 8.5/10. Results in `01_Assessments/swift/swift_assessment_2026-12-06.md`. Swift Module 1 ~70%, Module 2 ~40%.
-- **Next Orange Day (Mon Dec 14):** finish the warm-up first: explain why `let a = 3 + 0.5` compiles but `let d = b + c` doesn't ("literals ___, variables ___"). Then TSPL The Basics → Numeric Literals → Numeric Type Conversion → Basic Operators (Assignment, Arithmetic, Compound Assignment).
+- **Next Orange Day (Tue Dec 15):** TSPL The Basics → Numeric Literals → Numeric Type Conversion → Basic Operators (Assignment, Arithmetic, Compound Assignment). Quick warm-up: literals adapt only if they fit.
 
 ## Book Checkpoints
-- **🔵 C++ (*Bouras 3rd Ed.*):** Ch. 1–3 done (Dec 1). Ch. 4–5.7 read, 5.8 True/False done (Dec 3). **Ch. 5 done** (5.9 + 5.10 on Dec 5). **Ch. 6 done** (6.1, 6.3 on Dec 8; 6.2, 6.4, 6.5 on Dec 10). Next: Ch. 7 → Ch. 8.
+- **🔵 C++ (*Bouras 3rd Ed.*):** Ch. 1–3 done (Dec 1). Ch. 4–5.7 read, 5.8 True/False done (Dec 3). **Ch. 5 done** (5.9 + 5.10 on Dec 5). **Ch. 6 done** (6.1, 6.3 on Dec 8; 6.2, 6.4, 6.5 on Dec 10). Ch. 7.1–7.4 done, 7.5 in progress (Dec 12). Next: finish 7.5 → 7.6 → 7.7–7.9 → Ch. 8.
 - **🟠 Swift (*The Swift Programming Language, 6.2* — `04_Books/swift_book.epub`):** The Basics in progress — Constants and Variables ✅, Comments ✅, Semicolons ✅, Integers ✅, Floating-Point Numbers ✅, Type Safety and Type Inference ✅ (Dec 9). Next: Numeric Literals.
 
 ## Completed Concepts & Exercises
@@ -35,6 +35,10 @@
 - [x] `table.cpp` (Dec 10): aligned table with `\t`, correct `#include`, `std::`, and `\n` on every line on the first try
 - [x] Bouras 6.4 (Dec 10): `cin` is **not** a reserved word (library tool, needs `std::`; guided); `cout` shows text or variables; `cin` pauses the program; `cin >> a >> b` reads two values; a prompt is recommended but not required
 - [x] Bouras 6.5 (Dec 10): `cout << hello` prints the variable (guided), `cout << "HELLO"` prints the text, `"Hello\nHermes"` prints two lines, `cin >> data1data2` is one valid variable name (guided, confirmed by compiling)
+- [x] 7.1 (Dec 12): `=` is "put into", left side must be one variable (`price * 2 = total` and `5 = x` invalid); `b = a` copies, doesn't link (first trace swapped a/b, fixed with a trace table)
+- [x] 7.2 (Dec 12): integer division happens before storing: `double b = 9 / 2;` holds `4.0` and `cout` prints `4` (predicted 4.5, saw 4 by running it). Fix: `9.0 / 2` or `9 / 2.0`. `%` integers only
+- [x] 7.3 (Dec 12): `* / %` tied, left to right; `+ -` tied, left to right; no exponent operator. First try all 3 wrong (PEMDAS, no steps); with written steps all 3 right (`x = 4`, `y = 10`, `z = 11`)
+- [x] 7.4 (Dec 12): compound assignment trace 6/6 (`26 /= 5` → 5)
 - [x] Knowledge report updated after Ch. 5 and Ch. 6 (C++ curve point Dec 5 ≈ 21%); PDF rebuilt
 - [x] `%` remainder fixed (`4 % 10`, `3 % 7`, `15 % 7`, `10 % 4` correct)
 - [x] Swift Diagnostic Q4 (`01_Assessments/swift/swift_exercise_1.swift`): `readLine()` + `??` + `let`, verified with name / no input
@@ -47,8 +51,11 @@
 - **Still forgetting:** how to read an `int` (`std::cin >> age;`) had to be looked up in his own file. Final output lines should end with `\n`.
 - **Workflow:** `mkdir -p build &&` is needed in each new day folder (the linker error `open() failed ... build/...` means `build/` is missing). Optional shortcut `cpprun` was offered (add a function to `~/.zshrc`), not set up yet.
 - **Swift slips (Dec 9):** said `Int8` "cannot be negative" (it can, range is −128…127); wrote "Apple recommends `UInt`" (it's `Int`); said "32 digits" for `Float` (32 bits); thought a too-big value in `Float` overflows and crashes (it loses precision silently). Watch exact wording.
+- **Approach decision (Dec 13):** Richie chose to keep going chapter by chapter (explain, quiz, check every answer) rather than testing out of material, to make sure what he already knows is correct. Don't re-pitch test-outs. Optional: end each session with a short program he writes himself.
+- **Swift literals rule (Dec 13):** "literals adapt if they fit; locked variables need `Double(...)`". Took several tries: said `price * 3` won't compile, and changed the value (`* 4`) when fixing `n * 2.5`. When fixing code, keep the values and change only what's broken.
 - **Ahead-of-plan reading (Dec 9):** read about Swift classes on his own. Understood classes are reference types (two variables can point to the same object; structs are copied) and that `override` is required to replace an inherited method. Also read TSPL "A Swift Tour" pages 19–20 (passing functions as values, closures with `in`, `$0`/`$1`, `map`, `sorted`, a first `class`). Revisit in Module 7.
 - **`p2.swift` now:** line 2 was cleared entirely, so the file is one comment spanning lines 1–4 and compiles again. Fine as is.
+- **Ch. 7 habits (Dec 12):** write every step (in-head answers were wrong, written ones right). Declarations missing the variable name twice (`double = 9.0 / 2.0;`). Trace tables: values carry down until changed, and only the variable on the left changes.
 - **Reserved words vs. library (Dec 10):** thought `cin` was a reserved word and put `int`/`double` in the library group. Test: if it needs `std::` or an `#include`, it's not a reserved word.
 - **Still skipping reasons:** 6.5 Q1 and Q2 had letters only. 6.5 Q3 had a reason without being asked; keep that up.
 - **Type vs. value:** on Dec 7 answered "the value is a `String?`" (that's the type). Keep the two words separate: type = kind of box, value = what's inside.
