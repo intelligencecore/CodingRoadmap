@@ -3,14 +3,14 @@
 ## Current Status
 - **Active Phase:** Phase 1 — Programming Foundations
 - **Active Module:** C++ Module 1 done (Bouras Ch. 1–6, Dec 10) → Module 2 (Ch. 7–14) / Swift: TSPL The Basics
-- **Last Session:** Saturday, December 12, 2026, 🔵 Blue Day (C++). Bouras Ch. 7: 7.1 assignment ✅, 7.2 arithmetic + integer division ✅ (saw `double b = 9 / 2;` print `4` in `02_Days/Dec12_Blue/division.cpp`), 7.3 precedence ✅ (after writing every step), 7.4 compound assignment ✅ (trace table 6/6). 7.5 `++`/`--` in progress. Notes in `02_Days/Dec12_Blue/notes.md`.
+- **Last Session:** Monday, December 14, 2026, 🔵 Blue Day (C++). Short session: finished the 7.5 trace (x 5, y 3, z 5) and learned 7.6 String Operators (concept only). Ended before `full_name.cpp`.
 - **Last Orange Day:** Sunday, December 13, 2026 (was a rest day; Richie chose Swift, so the rotation shifted: Mon Dec 14 = Blue, Tue Dec 15 = Orange). Finished the literals-vs-variables warm-up: `price * 3` compiles (literal adapts), `n * 2.5` doesn't (2.5 can't become an Int), `n * r` doesn't; fix `Double(n) * 2.5`. Also read A Swift Tour pp. 22–23 (protocols, `mutating`, extensions, error handling). Notes in `02_Days/Dec13_Orange/notes.md`.
-- **Resume Here (next Blue Day, Mon Dec 14):** finish the 7.5 trace (`int x = 3; int y = x++; int z = ++x;`): line 2 = x 4, y 3 (his steps were right but the table didn't match); do line 3 starting from x = 4 → 7.6 String Operators → 7.7 True/False + 7.8 Multiple Choice → 7.9 Review Exercises (redo Ex. 7 with a trace table) → Ch. 8. Behind plan by about 3–4 Blue Days.
+- **Resume Here (next Blue Day, Wed Dec 16):** `02_Days/Dec16_Blue/full_name.cpp` (Bouras Ex. 7.6-1: prompt first and last name with `std::cin >>`, `fullName = first + " " + last`, print it) → 7.7 True/False + 7.8 Multiple Choice → 7.9 Review Exercises (redo Ex. 7 with a trace table) → Ch. 8. Behind the original plan by about one week (plan had Ch. 14 on Dec 12).
 - **Swift level check (Sun Dec 6, rest day):** about 8.5/10. Results in `01_Assessments/swift/swift_assessment_2026-12-06.md`. Swift Module 1 ~70%, Module 2 ~40%.
 - **Next Orange Day (Tue Dec 15):** TSPL The Basics → Numeric Literals → Numeric Type Conversion → Basic Operators (Assignment, Arithmetic, Compound Assignment). Quick warm-up: literals adapt only if they fit.
 
 ## Book Checkpoints
-- **🔵 C++ (*Bouras 3rd Ed.*):** Ch. 1–3 done (Dec 1). Ch. 4–5.7 read, 5.8 True/False done (Dec 3). **Ch. 5 done** (5.9 + 5.10 on Dec 5). **Ch. 6 done** (6.1, 6.3 on Dec 8; 6.2, 6.4, 6.5 on Dec 10). Ch. 7.1–7.4 done, 7.5 in progress (Dec 12). Next: finish 7.5 → 7.6 → 7.7–7.9 → Ch. 8.
+- **🔵 C++ (*Bouras 3rd Ed.*):** Ch. 1–3 done (Dec 1). Ch. 4–5.7 read, 5.8 True/False done (Dec 3). **Ch. 5 done** (5.9 + 5.10 on Dec 5). **Ch. 6 done** (6.1, 6.3 on Dec 8; 6.2, 6.4, 6.5 on Dec 10). Ch. 7.1–7.4 done (Dec 12), 7.5 done and 7.6 explained (Dec 14). Next: `full_name.cpp` → 7.7–7.9 → Ch. 8.
 - **🟠 Swift (*The Swift Programming Language, 6.2* — `04_Books/swift_book.epub`):** The Basics in progress — Constants and Variables ✅, Comments ✅, Semicolons ✅, Integers ✅, Floating-Point Numbers ✅, Type Safety and Type Inference ✅ (Dec 9). Next: Numeric Literals.
 
 ## Completed Concepts & Exercises
@@ -39,6 +39,7 @@
 - [x] 7.2 (Dec 12): integer division happens before storing: `double b = 9 / 2;` holds `4.0` and `cout` prints `4` (predicted 4.5, saw 4 by running it). Fix: `9.0 / 2` or `9 / 2.0`. `%` integers only
 - [x] 7.3 (Dec 12): `* / %` tied, left to right; `+ -` tied, left to right; no exponent operator. First try all 3 wrong (PEMDAS, no steps); with written steps all 3 right (`x = 4`, `y = 10`, `z = 11`)
 - [x] 7.4 (Dec 12): compound assignment trace 6/6 (`26 /= 5` → 5)
+- [x] 7.5 (Dec 14): `int x = 3; int y = x++; int z = ++x;` → x 5, y 3, z 5. `++x` adds then hands over; `x++` hands over then adds
 - [x] Knowledge report updated after Ch. 5 and Ch. 6 (C++ curve point Dec 5 ≈ 21%); PDF rebuilt
 - [x] `%` remainder fixed (`4 % 10`, `3 % 7`, `15 % 7`, `10 % 4` correct)
 - [x] Swift Diagnostic Q4 (`01_Assessments/swift/swift_exercise_1.swift`): `readLine()` + `??` + `let`, verified with name / no input
