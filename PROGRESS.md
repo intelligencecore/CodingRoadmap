@@ -3,14 +3,14 @@
 ## Current Status
 - **Active Phase:** Phase 1 — Programming Foundations
 - **Active Module:** C++ Module 1 done (Bouras Ch. 1–6, Dec 10) → Module 2 (Ch. 7–14) / Swift: TSPL The Basics
-- **Last Session:** Tuesday, December 15, 2026, 🟠 Orange Day (Swift). Warm-up ✅ (literals adapt if they fit). TSPL Numeric Literals ✅ and Numeric Type Conversion ✅. Ran `02_Days/Dec15_Orange/cents.swift`: `Int(19.99 * 100)` gives 1998 (Double approximation + chop). Fix: `Int((price * 100).rounded())`.
-- **Last Blue Day:** Monday, December 14, 2026, 🔵 Blue Day (C++). Short session: finished the 7.5 trace (x 5, y 3, z 5) and learned 7.6 String Operators (concept only). Ended before `full_name.cpp`.
-- **Resume Here (next Blue Day, Wed Dec 16):** `02_Days/Dec16_Blue/full_name.cpp` (Bouras Ex. 7.6-1: prompt first and last name with `std::cin >>`, `fullName = first + " " + last`, print it) → 7.7 True/False + 7.8 Multiple Choice → 7.9 Review Exercises (redo Ex. 7 with a trace table) → Ch. 8. Behind the original plan by about one week (plan had Ch. 14 on Dec 12).
+- **Last Session:** Wednesday, December 16, 2026, 🔵 Blue Day (C++). Short session: `02_Days/Dec16_Blue/full_name.cpp` (Bouras Ex. 7.6-1) works (`Nice to meet you Richie Marte!`). Before compiling it had `string`/`cout` without `std::` and `\n` outside quotes, fixed after hints. 7.6 done.
+- **Last Orange Day:** Tuesday, December 15, 2026, 🟠 Orange Day (Swift). Warm-up ✅ (literals adapt if they fit). TSPL Numeric Literals ✅ and Numeric Type Conversion ✅. Ran `02_Days/Dec15_Orange/cents.swift`: `Int(19.99 * 100)` gives 1998 (Double approximation + chop). Fix: `Int((price * 100).rounded())`.
+- **Resume Here (next Blue Day, Fri Dec 18):** 7.7 True/False + 7.8 Multiple Choice → 7.9 Review Exercises (redo Ex. 7 with a trace table) → Ch. 8. Finishing Ch. 7 triggers a knowledge report update. Behind the original plan by about one week.
 - **Swift level check (Sun Dec 6, rest day):** about 8.5/10. Results in `01_Assessments/swift/swift_assessment_2026-12-06.md`. Swift Module 1 ~70%, Module 2 ~40%.
 - **Next Orange Day (Thu Dec 17):** TSPL Basic Operators (new chapter): Assignment, Arithmetic, Compound Assignment, then Comparison. Mostly the same as C++ Ch. 7; focus on what's different in Swift (no `++`/`--`, `%` on negatives, overflow is an error). Warm-up: `0xFF` = 255 and `Int(-2.5)` = -2.
 
 ## Book Checkpoints
-- **🔵 C++ (*Bouras 3rd Ed.*):** Ch. 1–3 done (Dec 1). Ch. 4–5.7 read, 5.8 True/False done (Dec 3). **Ch. 5 done** (5.9 + 5.10 on Dec 5). **Ch. 6 done** (6.1, 6.3 on Dec 8; 6.2, 6.4, 6.5 on Dec 10). Ch. 7.1–7.4 done (Dec 12), 7.5 done and 7.6 explained (Dec 14). Next: `full_name.cpp` → 7.7–7.9 → Ch. 8.
+- **🔵 C++ (*Bouras 3rd Ed.*):** Ch. 1–3 done (Dec 1). Ch. 4–5.7 read, 5.8 True/False done (Dec 3). **Ch. 5 done** (5.9 + 5.10 on Dec 5). **Ch. 6 done** (6.1, 6.3 on Dec 8; 6.2, 6.4, 6.5 on Dec 10). Ch. 7.1–7.4 done (Dec 12), 7.5 done (Dec 14), 7.6 done (Dec 16). Next: 7.7–7.9 → Ch. 8.
 - **🟠 Swift (*The Swift Programming Language, 6.2* — `04_Books/swift_book.epub`):** The Basics in progress — Constants and Variables ✅, Comments ✅, Semicolons ✅, Integers ✅, Floating-Point Numbers ✅, Type Safety and Type Inference ✅ (Dec 9), Numeric Literals ✅, Numeric Type Conversion ✅ (Dec 15). Next: Basic Operators.
 
 ## Completed Concepts & Exercises
@@ -42,6 +42,7 @@
 - [x] 7.5 (Dec 14): `int x = 3; int y = x++; int z = ++x;` → x 5, y 3, z 5. `++x` adds then hands over; `x++` hands over then adds
 - [x] TSPL Numeric Literals (Dec 15): `0b` binary, `0o` octal, `0x` hex; underscores for readability; `e` literals are Double (`3e3` = 3000.0). Base conversion needed a full walkthrough; `0xFF` first said 256 (it's 255 = 240 + 15)
 - [x] TSPL Numeric Type Conversion (Dec 15): `UInt16(small)`; `Int(7.99)` = 7, `Int(-2.5)` = -2 (chops toward zero); `Int(19.99 * 100)` = 1998 by running it; fix with `.rounded()` first
+- [x] 7.6 (Dec 16): `full_name.cpp` joins first and last name with `+ " " +`; planned the steps as comments first
 - [x] Knowledge report updated after Ch. 5 and Ch. 6 (C++ curve point Dec 5 ≈ 21%); PDF rebuilt
 - [x] `%` remainder fixed (`4 % 10`, `3 % 7`, `15 % 7`, `10 % 4` correct)
 - [x] Swift Diagnostic Q4 (`01_Assessments/swift/swift_exercise_1.swift`): `readLine()` + `??` + `let`, verified with name / no input
@@ -51,6 +52,7 @@
 ## Roadblocks & Notes for Next Session
 - **Open (Mon Dec 7):** In `01_Assessments/swift/p2.swift`, delete only the inner `/*`. Prediction was "still compiles". Run it and read the first `error:` line.
 - **Compile errors (Dec 8):** read the first `error:` line. Pattern today: forgetting `std::` (`cin`, `getline`, `string`) and forgetting `#include <string>` (both `getline_fix.cpp` and `tabs.cpp`). Escape sequences like `\t` only work inside quotes.
+- **`std::` and `\n` slips again (Dec 16):** `string`, `cout` without `std::`, and `\n` outside quotes in `full_name.cpp` (same as `tabs.cpp` on Dec 8). Habit to build: compile early and read the first `error:` line.
 - **Still forgetting:** how to read an `int` (`std::cin >> age;`) had to be looked up in his own file. Final output lines should end with `\n`.
 - **Workflow:** `mkdir -p build &&` is needed in each new day folder (the linker error `open() failed ... build/...` means `build/` is missing). Optional shortcut `cpprun` was offered (add a function to `~/.zshrc`), not set up yet.
 - **Swift slips (Dec 9):** said `Int8` "cannot be negative" (it can, range is −128…127); wrote "Apple recommends `UInt`" (it's `Int`); said "32 digits" for `Float` (32 bits); thought a too-big value in `Float` overflows and crashes (it loses precision silently). Watch exact wording.
