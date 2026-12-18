@@ -3,15 +3,15 @@
 ## Current Status
 - **Active Phase:** Phase 1 — Programming Foundations
 - **Active Module:** C++ Module 1 done (Bouras Ch. 1–6, Dec 10) → Module 2 (Ch. 7–14) / Swift: TSPL The Basics
-- **Last Session:** Wednesday, December 16, 2026, 🔵 Blue Day (C++). Short session: `02_Days/Dec16_Blue/full_name.cpp` (Bouras Ex. 7.6-1) works (`Nice to meet you Richie Marte!`). Before compiling it had `string`/`cout` without `std::` and `\n` outside quotes, fixed after hints. 7.6 done.
-- **Last Orange Day:** Tuesday, December 15, 2026, 🟠 Orange Day (Swift). Warm-up ✅ (literals adapt if they fit). TSPL Numeric Literals ✅ and Numeric Type Conversion ✅. Ran `02_Days/Dec15_Orange/cents.swift`: `Int(19.99 * 100)` gives 1998 (Double approximation + chop). Fix: `Int((price * 100).rounded())`.
+- **Last Session:** Thursday, December 17, 2026, 🟠 Orange Day (Swift). TSPL Basic Operators, part 1: Swift differences from C++ (no `++`/`--`, assignment returns no value, overflow crashes), `%` with negatives, comparison operators. Notes in `02_Days/Dec17_Orange/notes.md`.
+- **Last Blue Day:** Wednesday, December 16, 2026, 🔵 Blue Day (C++). Short session: `02_Days/Dec16_Blue/full_name.cpp` (Bouras Ex. 7.6-1) works (`Nice to meet you Richie Marte!`). Before compiling it had `string`/`cout` without `std::` and `\n` outside quotes, fixed after hints. 7.6 done.
 - **Resume Here (next Blue Day, Fri Dec 18):** 7.7 True/False + 7.8 Multiple Choice → 7.9 Review Exercises (redo Ex. 7 with a trace table) → Ch. 8. Finishing Ch. 7 triggers a knowledge report update. Behind the original plan by about one week.
 - **Swift level check (Sun Dec 6, rest day):** about 8.5/10. Results in `01_Assessments/swift/swift_assessment_2026-12-06.md`. Swift Module 1 ~70%, Module 2 ~40%.
-- **Next Orange Day (Thu Dec 17):** TSPL Basic Operators (new chapter): Assignment, Arithmetic, Compound Assignment, then Comparison. Mostly the same as C++ Ch. 7; focus on what's different in Swift (no `++`/`--`, `%` on negatives, overflow is an error). Warm-up: `0xFF` = 255 and `Int(-2.5)` = -2.
+- **Next Orange Day (Sat Dec 19):** TSPL Basic Operators, part 2: Ternary Conditional (`? :`), Nil-Coalescing (`??`, already known), Range Operators (`1...5`, `1..<5`), Logical Operators (`&&`, `||`, `!`). Warm-up: `10 % -3` = 1 (kept answering with decimals).
 
 ## Book Checkpoints
 - **🔵 C++ (*Bouras 3rd Ed.*):** Ch. 1–3 done (Dec 1). Ch. 4–5.7 read, 5.8 True/False done (Dec 3). **Ch. 5 done** (5.9 + 5.10 on Dec 5). **Ch. 6 done** (6.1, 6.3 on Dec 8; 6.2, 6.4, 6.5 on Dec 10). Ch. 7.1–7.4 done (Dec 12), 7.5 done (Dec 14), 7.6 done (Dec 16). Next: 7.7–7.9 → Ch. 8.
-- **🟠 Swift (*The Swift Programming Language, 6.2* — `04_Books/swift_book.epub`):** The Basics in progress — Constants and Variables ✅, Comments ✅, Semicolons ✅, Integers ✅, Floating-Point Numbers ✅, Type Safety and Type Inference ✅ (Dec 9), Numeric Literals ✅, Numeric Type Conversion ✅ (Dec 15). Next: Basic Operators.
+- **🟠 Swift (*The Swift Programming Language, 6.2* — `04_Books/swift_book.epub`):** The Basics in progress — Constants and Variables ✅, Comments ✅, Semicolons ✅, Integers ✅, Floating-Point Numbers ✅, Type Safety and Type Inference ✅ (Dec 9), Numeric Literals ✅, Numeric Type Conversion ✅ (Dec 15). Basic Operators part 1 ✅ (Dec 17). Next: Ternary, Ranges, Logical.
 
 ## Completed Concepts & Exercises
 - [x] C++ compiler & console environment set up (CLion → Apple clang 21.0.0, CMake 4.4.2 + Ninja, LLDB 21.1.7)
@@ -43,6 +43,7 @@
 - [x] TSPL Numeric Literals (Dec 15): `0b` binary, `0o` octal, `0x` hex; underscores for readability; `e` literals are Double (`3e3` = 3000.0). Base conversion needed a full walkthrough; `0xFF` first said 256 (it's 255 = 240 + 15)
 - [x] TSPL Numeric Type Conversion (Dec 15): `UInt16(small)`; `Int(7.99)` = 7, `Int(-2.5)` = -2 (chops toward zero); `Int(19.99 * 100)` = 1998 by running it; fix with `.rounded()` first
 - [x] 7.6 (Dec 16): `full_name.cpp` joins first and last name with `+ " " +`; planned the steps as comments first
+- [x] TSPL Basic Operators part 1 (Dec 17): no `++`/`--` (A/B/C check correct with reasons); `if x = y` won't compile; overflow crashes; `-10 % 3` = -1 ✅, `10 % -3` = 1 (answered 2.9 twice, treating `%` like division); "failing fast prevents silent data corruption"; comparison check 4/4 (`x % 3 == 1` in the right order, `"Swift" != "swift"`)
 - [x] Knowledge report updated after Ch. 5 and Ch. 6 (C++ curve point Dec 5 ≈ 21%); PDF rebuilt
 - [x] `%` remainder fixed (`4 % 10`, `3 % 7`, `15 % 7`, `10 % 4` correct)
 - [x] Swift Diagnostic Q4 (`01_Assessments/swift/swift_exercise_1.swift`): `readLine()` + `??` + `let`, verified with name / no input
