@@ -3,11 +3,11 @@
 ## Current Status
 - **Active Phase:** Phase 1 — Programming Foundations
 - **Active Module:** C++ Module 1 done (Bouras Ch. 1–6, Dec 10) → Module 2 (Ch. 7–14) / Swift: TSPL The Basics
-- **Last Session:** Friday, December 18, 2026, 🔵 Blue Day (C++). Bouras 7.7 True/False Q1–Q12: 8/12. Missed Q1 (`x = 5` is "put 5 into x", not "equal"), Q7 ("cannot" makes it false), Q10 (`MOD` is flowchart-only, not a C++ keyword), Q11 (`0 % 5` is 0, not 5). Q7 and Q11 had the right idea but the wrong letter.
-- **Last Orange Day:** Thursday, December 17, 2026, 🟠 Orange Day (Swift). TSPL Basic Operators, part 1: Swift differences from C++ (no `++`/`--`, assignment returns no value, overflow crashes), `%` with negatives, comparison operators. Notes in `02_Days/Dec17_Orange/notes.md`.
+- **Last Session:** Saturday, December 19, 2026, 🟠 Orange Day (Swift). No session (no time); Richie read the Swift book on his own (sections not specified).
+- **Last Blue Day:** Friday, December 18, 2026, 🔵 Blue Day (C++). Bouras 7.7 True/False Q1–Q12: 8/12. Missed Q1 (`x = 5` is "put 5 into x", not "equal"), Q7 ("cannot" makes it false), Q10 (`MOD` is flowchart-only, not a C++ keyword), Q11 (`0 % 5` is 0, not 5). Q7 and Q11 had the right idea but the wrong letter.
 - **Resume Here (next Blue Day, Mon Dec 21; Sun Dec 20 is the weekly rest day):** 7.7 True/False Q13–Q24 (Batch 3: precedence and averages, write steps for 15–17; Batch 4: Q19–24) → 7.8 Multiple Choice (8) → 7.9 Review Exercises (redo Ex. 7 with a trace table) → Ch. 8 → skip Ch. 9 (already planned; he knows VS Code) → Ch. 10. Finishing Ch. 7 triggers a knowledge report update.
 - **Swift level check (Sun Dec 6, rest day):** about 8.5/10. Results in `01_Assessments/swift/swift_assessment_2026-12-06.md`. Swift Module 1 ~70%, Module 2 ~40%.
-- **Next Orange Day (Sat Dec 19):** TSPL Basic Operators, part 2: Ternary Conditional (`? :`), Nil-Coalescing (`??`, already known), Range Operators (`1...5`, `1..<5`), Logical Operators (`&&`, `||`, `!`). Warm-up: `10 % -3` = 1 (kept answering with decimals).
+- **Next Orange Day (Tue Dec 22):** first ask which TSPL sections he read on Dec 19 and do a quick check on them. Then TSPL Basic Operators, part 2: Ternary Conditional (`? :`), Range Operators (`1...5`, `1..<5`), Logical Operators (`&&`, `||`, `!`). Warm-up: `10 % -3` = 1 (kept answering with decimals).
 
 ## Book Checkpoints
 - **🔵 C++ (*Bouras 3rd Ed.*):** Ch. 1–3 done (Dec 1). Ch. 4–5.7 read, 5.8 True/False done (Dec 3). **Ch. 5 done** (5.9 + 5.10 on Dec 5). **Ch. 6 done** (6.1, 6.3 on Dec 8; 6.2, 6.4, 6.5 on Dec 10). Ch. 7.1–7.4 done (Dec 12), 7.5 done (Dec 14), 7.6 done (Dec 16), 7.7 Q1–Q12 (Dec 18). Next: 7.7 Q13–24 → 7.8 → 7.9 → Ch. 8.
