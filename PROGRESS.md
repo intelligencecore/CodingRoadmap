@@ -3,14 +3,14 @@
 ## Current Status
 - **Active Phase:** Phase 1 — Programming Foundations
 - **Active Module:** C++ Module 1 done (Bouras Ch. 1–6, Dec 10) → Module 2 (Ch. 7–14) / Swift: TSPL The Basics
-- **Last Session:** Saturday, December 19, 2026, 🟠 Orange Day (Swift). No session (no time); Richie read the Swift book on his own (sections not specified).
-- **Last Blue Day:** Friday, December 18, 2026, 🔵 Blue Day (C++). Bouras 7.7 True/False Q1–Q12: 8/12. Missed Q1 (`x = 5` is "put 5 into x", not "equal"), Q7 ("cannot" makes it false), Q10 (`MOD` is flowchart-only, not a C++ keyword), Q11 (`0 % 5` is 0, not 5). Q7 and Q11 had the right idea but the wrong letter.
-- **Resume Here (next Blue Day, Mon Dec 21; Sun Dec 20 is the weekly rest day):** 7.7 True/False Q13–Q24 (Batch 3: precedence and averages, write steps for 15–17; Batch 4: Q19–24) → 7.8 Multiple Choice (8) → 7.9 Review Exercises (redo Ex. 7 with a trace table) → Ch. 8 → skip Ch. 9 (already planned; he knows VS Code) → Ch. 10. Finishing Ch. 7 triggers a knowledge report update.
+- **Last Session:** Monday, December 21, 2026, 🔵 Blue Day (C++). Quick session: Bouras 7.7 Q13–Q18 6/6 (every letter matched its reason). 7.7 total so far 14/18.
+- **Last Orange Day:** Saturday, December 19, 2026, 🟠 Orange Day (Swift). No session (no time); Richie read the Swift book on his own (sections not specified).
+- **Resume Here (next Blue Day, Wed Dec 23):** 7.7 True/False Q19–Q24 (last batch) → 7.8 Multiple Choice (8) → 7.9 Review Exercises (redo Ex. 7 with a trace table) → Ch. 8 → skip Ch. 9 → Ch. 10. Finishing Ch. 7 triggers a knowledge report update.
 - **Swift level check (Sun Dec 6, rest day):** about 8.5/10. Results in `01_Assessments/swift/swift_assessment_2026-12-06.md`. Swift Module 1 ~70%, Module 2 ~40%.
 - **Next Orange Day (Tue Dec 22):** first ask which TSPL sections he read on Dec 19 and do a quick check on them. Then TSPL Basic Operators, part 2: Ternary Conditional (`? :`), Range Operators (`1...5`, `1..<5`), Logical Operators (`&&`, `||`, `!`). Warm-up: `10 % -3` = 1 (kept answering with decimals).
 
 ## Book Checkpoints
-- **🔵 C++ (*Bouras 3rd Ed.*):** Ch. 1–3 done (Dec 1). Ch. 4–5.7 read, 5.8 True/False done (Dec 3). **Ch. 5 done** (5.9 + 5.10 on Dec 5). **Ch. 6 done** (6.1, 6.3 on Dec 8; 6.2, 6.4, 6.5 on Dec 10). Ch. 7.1–7.4 done (Dec 12), 7.5 done (Dec 14), 7.6 done (Dec 16), 7.7 Q1–Q12 (Dec 18). Next: 7.7 Q13–24 → 7.8 → 7.9 → Ch. 8.
+- **🔵 C++ (*Bouras 3rd Ed.*):** Ch. 1–3 done (Dec 1). Ch. 4–5.7 read, 5.8 True/False done (Dec 3). **Ch. 5 done** (5.9 + 5.10 on Dec 5). **Ch. 6 done** (6.1, 6.3 on Dec 8; 6.2, 6.4, 6.5 on Dec 10). Ch. 7.1–7.4 done (Dec 12), 7.5 done (Dec 14), 7.6 done (Dec 16), 7.7 Q1–Q12 (Dec 18), Q13–Q18 (Dec 21). Next: 7.7 Q19–24 → 7.8 → 7.9 → Ch. 8.
 - **🟠 Swift (*The Swift Programming Language, 6.2* — `04_Books/swift_book.epub`):** The Basics in progress — Constants and Variables ✅, Comments ✅, Semicolons ✅, Integers ✅, Floating-Point Numbers ✅, Type Safety and Type Inference ✅ (Dec 9), Numeric Literals ✅, Numeric Type Conversion ✅ (Dec 15). Basic Operators part 1 ✅ (Dec 17). Next: Ternary, Ranges, Logical.
 
 ## Completed Concepts & Exercises
@@ -45,6 +45,7 @@
 - [x] 7.6 (Dec 16): `full_name.cpp` joins first and last name with `+ " " +`; planned the steps as comments first
 - [x] TSPL Basic Operators part 1 (Dec 17): no `++`/`--` (A/B/C check correct with reasons); `if x = y` won't compile; overflow crashes; `-10 % 3` = -1 ✅, `10 % -3` = 1 (answered 2.9 twice, treating `%` like division); "failing fast prevents silent data corruption"; comparison check 4/4 (`x % 3 == 1` in the right order, `"Swift" != "swift"`)
 - [x] 7.7 Q1–Q12 (Dec 18): 8/12. Correct: Q2–Q6 ("only"/"must always" traps), Q8, Q9, Q12 (`5 % 0` impossible, undefined behavior)
+- [x] 7.7 Q13–Q18 (Dec 21): 6/6. Precedence (`* / %` first, tied left to right), `8 / 4 * 2` = 4, `4 + 6 / 6 + 4` = 9, `a + b + c / 3.0` only divides c (needs parentheses), `a += 1`
 - [x] Knowledge report updated after Ch. 5 and Ch. 6 (C++ curve point Dec 5 ≈ 21%); PDF rebuilt
 - [x] `%` remainder fixed (`4 % 10`, `3 % 7`, `15 % 7`, `10 % 4` correct)
 - [x] Swift Diagnostic Q4 (`01_Assessments/swift/swift_exercise_1.swift`): `readLine()` + `??` + `let`, verified with name / no input
@@ -64,7 +65,7 @@
 - **`p2.swift` now:** line 2 was cleared entirely, so the file is one comment spanning lines 1–4 and compiles again. Fine as is.
 - **Ch. 7 habits (Dec 12):** write every step (in-head answers were wrong, written ones right). Declarations missing the variable name twice (`double = 9.0 / 2.0;`). Trace tables: values carry down until changed, and only the variable on the left changes.
 - **Reserved words vs. library (Dec 10):** thought `cin` was a reserved word and put `int`/`double` in the library group. Test: if it needs `std::` or an `#include`, it's not a reserved word.
-- **True/False habit (Dec 18):** check that the letter matches the reason. Q7 and Q11 had correct reasoning but the opposite letter. Read the whole statement (Q11 said x gets 5).
+- **True/False habit (Dec 18):** check that the letter matches the reason (fixed on Dec 21: 6/6 matched). Q7 and Q11 had correct reasoning but the opposite letter. Read the whole statement (Q11 said x gets 5).
 - **Still skipping reasons:** 6.5 Q1 and Q2 had letters only. 6.5 Q3 had a reason without being asked; keep that up.
 - **Type vs. value:** on Dec 7 answered "the value is a `String?`" (that's the type). Keep the two words separate: type = kind of box, value = what's inside.
 - **Next knowledge report update:** move the Swift weak spot "Enter gives `\"\"`, not `nil`" from Needs review to Fixed (Dec 7 experiment), and mark `String?` as written correctly.
