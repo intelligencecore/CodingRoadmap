@@ -3,15 +3,15 @@
 ## Current Status
 - **Active Phase:** Phase 1 — Programming Foundations
 - **Active Module:** C++ Module 1 done (Bouras Ch. 1–6, Dec 10) → Module 2 (Ch. 7–14) / Swift: TSPL The Basics
-- **Last Session:** Monday, December 21, 2026, 🔵 Blue Day (C++). Quick session: Bouras 7.7 Q13–Q18 6/6 (every letter matched its reason). 7.7 total so far 14/18.
-- **Last Orange Day:** Saturday, December 19, 2026, 🟠 Orange Day (Swift). No session (no time); Richie read the Swift book on his own (sections not specified).
+- **Last Session:** Tuesday, December 22, 2026, 🟠 Orange Day (Swift). Warm-up `10 % -3` = 1 ✅ (after taking the sign from the right number first). TSPL Basic Operators part 2: ternary 3/3, ranges (counts 3/3; `.contains(3)` swapped, then understood it checks the value 3), logical (1/3 first try, fixed with written steps). **TSPL Basic Operators chapter finished.** Knowledge report updated. Notes in `02_Days/Dec22_Orange/notes.md`.
+- **Last Blue Day:** Monday, December 21, 2026, 🔵 Blue Day (C++). Quick session: Bouras 7.7 Q13–Q18 6/6 (every letter matched its reason). 7.7 total so far 14/18.
 - **Resume Here (next Blue Day, Wed Dec 23):** 7.7 True/False Q19–Q24 (last batch) → 7.8 Multiple Choice (8) → 7.9 Review Exercises (redo Ex. 7 with a trace table) → Ch. 8 → skip Ch. 9 → Ch. 10. Finishing Ch. 7 triggers a knowledge report update.
 - **Swift level check (Sun Dec 6, rest day):** about 8.5/10. Results in `01_Assessments/swift/swift_assessment_2026-12-06.md`. Swift Module 1 ~70%, Module 2 ~40%.
-- **Next Orange Day (Tue Dec 22):** first ask which TSPL sections he read on Dec 19 and do a quick check on them. Then TSPL Basic Operators, part 2: Ternary Conditional (`? :`), Range Operators (`1...5`, `1..<5`), Logical Operators (`&&`, `||`, `!`). Warm-up: `10 % -3` = 1 (kept answering with decimals).
+- **Next Orange Day (Thu Dec 24):** back to TSPL The Basics for the sections left: Type Aliases → Booleans → Tuples → Optionals (Swift Module 7 starts here; `String?` and `??` already known) → Error Handling → Assertions and Preconditions. Warm-up: `!(true && false)` = true (do the parentheses first, then flip).
 
 ## Book Checkpoints
 - **🔵 C++ (*Bouras 3rd Ed.*):** Ch. 1–3 done (Dec 1). Ch. 4–5.7 read, 5.8 True/False done (Dec 3). **Ch. 5 done** (5.9 + 5.10 on Dec 5). **Ch. 6 done** (6.1, 6.3 on Dec 8; 6.2, 6.4, 6.5 on Dec 10). Ch. 7.1–7.4 done (Dec 12), 7.5 done (Dec 14), 7.6 done (Dec 16), 7.7 Q1–Q12 (Dec 18), Q13–Q18 (Dec 21). Next: 7.7 Q19–24 → 7.8 → 7.9 → Ch. 8.
-- **🟠 Swift (*The Swift Programming Language, 6.2* — `04_Books/swift_book.epub`):** The Basics in progress — Constants and Variables ✅, Comments ✅, Semicolons ✅, Integers ✅, Floating-Point Numbers ✅, Type Safety and Type Inference ✅ (Dec 9), Numeric Literals ✅, Numeric Type Conversion ✅ (Dec 15). Basic Operators part 1 ✅ (Dec 17). Next: Ternary, Ranges, Logical.
+- **🟠 Swift (*The Swift Programming Language, 6.2* — `04_Books/swift_book.epub`):** The Basics in progress — Constants and Variables ✅, Comments ✅, Semicolons ✅, Integers ✅, Floating-Point Numbers ✅, Type Safety and Type Inference ✅ (Dec 9), Numeric Literals ✅, Numeric Type Conversion ✅ (Dec 15). Basic Operators chapter ✅ (Dec 17, Dec 22). Next: The Basics → Type Aliases, Booleans, Tuples, Optionals.
 
 ## Completed Concepts & Exercises
 - [x] C++ compiler & console environment set up (CLion → Apple clang 21.0.0, CMake 4.4.2 + Ninja, LLDB 21.1.7)
@@ -46,7 +46,8 @@
 - [x] TSPL Basic Operators part 1 (Dec 17): no `++`/`--` (A/B/C check correct with reasons); `if x = y` won't compile; overflow crashes; `-10 % 3` = -1 ✅, `10 % -3` = 1 (answered 2.9 twice, treating `%` like division); "failing fast prevents silent data corruption"; comparison check 4/4 (`x % 3 == 1` in the right order, `"Swift" != "swift"`)
 - [x] 7.7 Q1–Q12 (Dec 18): 8/12. Correct: Q2–Q6 ("only"/"must always" traps), Q8, Q9, Q12 (`5 % 0` impossible, undefined behavior)
 - [x] 7.7 Q13–Q18 (Dec 21): 6/6. Precedence (`* / %` first, tied left to right), `8 / 4 * 2` = 4, `4 + 6 / 6 + 4` = 9, `a + b + c / 3.0` only divides c (needs parentheses), `a += 1`
-- [x] Knowledge report updated after Ch. 5 and Ch. 6 (C++ curve point Dec 5 ≈ 21%); PDF rebuilt
+- [x] TSPL Basic Operators part 2 (Dec 22): ternary `cond ? a : b` 3/3; ranges `...` vs `..<` (counts 3/3, `.contains` after guidance); logical `!`, `&&`, `||` with short-circuit (written steps fixed lines 1 and 3)
+- [x] Knowledge report updated after Ch. 5, Ch. 6, and TSPL Basic Operators (C++ curve point Dec 5 ≈ 21%); PDF rebuilt
 - [x] `%` remainder fixed (`4 % 10`, `3 % 7`, `15 % 7`, `10 % 4` correct)
 - [x] Swift Diagnostic Q4 (`01_Assessments/swift/swift_exercise_1.swift`): `readLine()` + `??` + `let`, verified with name / no input
 - [x] Swift `let` vs `var`, type inference (`10` → Int, `10.0` → Double, `"10"` → String), type annotations
