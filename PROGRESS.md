@@ -3,14 +3,14 @@
 ## Current Status
 - **Active Phase:** Phase 1 — Programming Foundations
 - **Active Module:** C++ Module 1 done (Bouras Ch. 1–6, Dec 10) → Module 2 (Ch. 7–14) / Swift: TSPL The Basics
-- **Last Session:** Thursday, December 24, 2026, 🟠 Orange Day (Swift). First FULL session (warm-up, 3 sections, checks, build). Warm-up: `true || false` answered false twice (it's true; `||` needs one side). TSPL Type Aliases ✅, Booleans ✅ (4/4), Tuples ✅ (decompose was backwards at first). Built `02_Days/Dec24_Orange/tuples.swift` (named tuple with `GB` alias, decomposition) and fixed `phone.GB` and `print(let ...)` errors himself.
-- **Last Blue Day:** Wednesday, December 23, 2026, 🔵 Blue Day (C++). **7.7 finished: 19/24** (Q19–24: right letters on 5/6 but wrong reasons on Q21 and Q23; missed Q22 `a -= a + 1` is always −1). **7.8 finished: 5/8** (missed Q2 `a = b` means put b into a, Q3 `0 % 10 + 2` = 2, Q4 none are valid; Q7 right letter, reason is missing output). Notes in `02_Days/Dec23_Blue/notes.md`.
-- **Resume Here (next Blue Day, Fri Dec 25):** 7.9 Review Exercises (redo Ex. 7 with a trace table) → Ch. 7 finished → knowledge report update → Ch. 8 (Trace Tables) → skip Ch. 9 → Ch. 10. Warm-up: read `a = b` aloud correctly ("put b into a").
+- **Last Session:** Friday, December 25, 2026, 🔵 Blue Day (C++). Full session. Warm-up: read `a = b` as "put b into a" ✅. Bouras 7.9 Ex. 1 8/10 (v: `a = hello` is a variable, valid; viii: `=+` isn't `+=`), Ex. 2 6/6, Ex. 3 4/4 (after fixing `1 / 2.0` = 0.5), Ex. 4 2/2 (`b++` prints 26), Ex. 5 i (`a += 0` → 5, after a hint), Ex. 6 6/6 with steps, **Ex. 7 done with trace tables** (i: `2 * 3`; ii: prints 4). Flipped the `%` rule twice more (`3 % 7`, `4 % 8`), fixed with a quick check 3/3. Notes in `02_Days/Dec25_Blue/notes.md`.
+- **Last Orange Day:** Thursday, December 24, 2026, 🟠 Orange Day (Swift). First FULL session (warm-up, 3 sections, checks, build). Warm-up: `true || false` answered false twice (it's true; `||` needs one side). TSPL Type Aliases ✅, Booleans ✅ (4/4), Tuples ✅ (decompose was backwards at first). Built `02_Days/Dec24_Orange/tuples.swift` (named tuple with `GB` alias, decomposition) and fixed `phone.GB` and `print(let ...)` errors himself.
+- **Resume Here (next Blue Day, Mon Dec 28; Sun Dec 27 is the rest day):** 7.9 Ex. 5 ii (one line) → Ex. 8 (`a % b` six cases) → Ex. 9 (`b * (a % b) + a / b`) → Ex. 10–12 → **Ch. 7 finished** → knowledge report update → Ch. 8 (Trace Tables) → skip Ch. 9 → Ch. 10. Warm-up: `3 % 7`, `4 % 8` (smaller left number gives back the left number).
 - **Swift level check (Sun Dec 6, rest day):** about 8.5/10. Results in `01_Assessments/swift/swift_assessment_2026-12-06.md`. Swift Module 1 ~70%, Module 2 ~40%.
 - **Next Orange Day (Sat Dec 26):** full session. TSPL The Basics → Optionals (Swift Module 7 starts; `String?`, `??`, `nil` already known; new: `if let`, force unwrap `!`, optional binding) → Error Handling → Assertions and Preconditions (finishes The Basics → knowledge report update). Warm-up: `true || false` = true, and `let (a, b) = tuple` direction.
 
 ## Book Checkpoints
-- **🔵 C++ (*Bouras 3rd Ed.*):** Ch. 1–3 done (Dec 1). Ch. 4–5.7 read, 5.8 True/False done (Dec 3). **Ch. 5 done** (5.9 + 5.10 on Dec 5). **Ch. 6 done** (6.1, 6.3 on Dec 8; 6.2, 6.4, 6.5 on Dec 10). Ch. 7.1–7.4 done (Dec 12), 7.5 done (Dec 14), 7.6 done (Dec 16), 7.7 done 19/24 (Dec 18–23), 7.8 done 5/8 (Dec 23). Next: 7.9 → Ch. 8.
+- **🔵 C++ (*Bouras 3rd Ed.*):** Ch. 1–3 done (Dec 1). Ch. 4–5.7 read, 5.8 True/False done (Dec 3). **Ch. 5 done** (5.9 + 5.10 on Dec 5). **Ch. 6 done** (6.1, 6.3 on Dec 8; 6.2, 6.4, 6.5 on Dec 10). Ch. 7.1–7.4 done (Dec 12), 7.5 done (Dec 14), 7.6 done (Dec 16), 7.7 done 19/24 (Dec 18–23), 7.8 done 5/8 (Dec 23), 7.9 Ex. 1–7 (Dec 25). Next: 7.9 Ex. 8–12 → Ch. 8.
 - **🟠 Swift (*The Swift Programming Language, 6.2* — `04_Books/swift_book.epub`):** The Basics in progress — Constants and Variables ✅, Comments ✅, Semicolons ✅, Integers ✅, Floating-Point Numbers ✅, Type Safety and Type Inference ✅ (Dec 9), Numeric Literals ✅, Numeric Type Conversion ✅ (Dec 15). Basic Operators chapter ✅ (Dec 17, Dec 22). The Basics: Type Aliases ✅, Booleans ✅, Tuples ✅ (Dec 24). Next: Optionals → Error Handling → Assertions.
 
 ## Completed Concepts & Exercises
@@ -52,6 +52,7 @@
 - [x] TSPL Type Aliases (Dec 24): `typealias Meters = Double` is a nickname, not a new type (2/2)
 - [x] TSPL Booleans (Dec 24): `if` needs a Bool; `if count { }` won't compile (4/4 with reason)
 - [x] TSPL Tuples (Dec 24): `.0`, named parts, decomposition `let (c, m) = result` (first wrote it backwards), `_`; full type `(code: Int, message: String)`. Build: `tuples.swift`; fixed "no member 'GB'" (type vs name) and "can't declare inside print" / "invalid redeclaration" on his own
+- [x] 7.9 Ex. 1–7 (Dec 25): syntax check 8/10, types 6/6, precedence matching 4/4, `b++` output 2/2, `%` set 6/6 with steps, Ex. 7 trace tables done (only the variable on the left changes; first table wrongly changed `a` on the `c` line)
 - [x] Knowledge report updated after Ch. 5, Ch. 6, and TSPL Basic Operators (C++ curve point Dec 5 ≈ 21%); PDF rebuilt
 - [x] `%` remainder fixed (`4 % 10`, `3 % 7`, `15 % 7`, `10 % 4` correct)
 - [x] Swift Diagnostic Q4 (`01_Assessments/swift/swift_exercise_1.swift`): `readLine()` + `??` + `let`, verified with name / no input
@@ -71,6 +72,7 @@
 - **`p2.swift` now:** line 2 was cleared entirely, so the file is one comment spanning lines 1–4 and compiles again. Fine as is.
 - **Ch. 7 habits (Dec 12):** write every step (in-head answers were wrong, written ones right). Declarations missing the variable name twice (`double = 9.0 / 2.0;`). Trace tables: values carry down until changed, and only the variable on the left changes.
 - **Reserved words vs. library (Dec 10):** thought `cin` was a reserved word and put `int`/`double` in the library group. Test: if it needs `std::` or an `#include`, it's not a reserved word.
+- **`%` with a smaller left number (Dec 23, Dec 25):** answered the RIGHT number 3 times (`0 % 10`, `3 % 7`, `4 % 8`). Rule: a smaller left number gives back the LEFT number (4 cookies, bags of 8 → 4 left in your hand). Quick check 3/3 after.
 - **Logical OR (Dec 24):** answered `true || false` as false twice. `||` is false only when BOTH sides are false.
 - **Full sessions (Dec 24):** Richie chose to do more per day (warm-up, new material, exercises, build) to catch up on pace.
 - **`=` reading (Dec 23):** said "is equal to" again in 7.8 Q2 and Q5 (also 7.7 Q1). Always read it as "put the right side into the left side".
