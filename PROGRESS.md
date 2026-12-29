@@ -3,15 +3,15 @@
 ## Current Status
 - **Active Phase:** Phase 1 — Programming Foundations
 - **Active Module:** C++ Module 1 done (Bouras Ch. 1–6, Dec 10) → Module 2 (Ch. 7–14) / Swift: TSPL The Basics
-- **Last Session:** Sunday, December 27, 2026, 🔵 Blue Day (C++), extra day off. Warm-up `3 % 7` = 3, `4 % 8` = 4 ✅. Bouras 7.9 Ex. 5 ii (6), Ex. 8 6/6, Ex. 9 2/2 (substituted 5 for b = 2 in ii), Ex. 10 ✅, Ex. 11 (first changed the operators instead of filling the blanks; then ii = 1, i = -3), Ex. 12 ✅. **Bouras Ch. 7 finished.** Knowledge report updated.
-- **Last Orange Day:** Saturday, December 26, 2026, 🟠 Orange Day (Swift). Full session (build unfinished). Warm-up 2/2 (`true || false` and tuple decompose fixed). TSPL Optionals ✅: `Type?`, `Int("text")` returns `Int?` (missed `Int("4.2")` and `Int("")` are nil), `??` (Q3 20 after steps), `if let`, force unwrap `!` ("unwrap or crash"). Check: B right, A (21) and C (8, a plain Int after `!`) after hints. Build `02_Days/Dec26_Orange/ageCheck.swift` started but has type errors.
-- **Resume Here (next Blue Day, Tue Dec 29):** Bouras Ch. 8 (Trace Tables): 8.1 What is a Trace Table → examples → 8.x reviews → skip Ch. 9 (Visual Studio) → Ch. 10. Build: a small program traced by hand first, then run to check.
+- **Last Session:** Monday, December 28, 2026, 🟠 Orange Day (Swift). Finished `02_Days/Dec28_Orange/ageCheck.swift` (tested 25 → 26, twenty → not valid, Enter → not valid; fixes the Dec 4/7 empty-string problem). TSPL Error Handling ✅ (missed that `print("Done")` after do/catch always runs) and Assertions and Preconditions ✅ (Q1 backwards: false condition stops the program). **TSPL The Basics chapter finished.** Knowledge report updated.
+- **Last Blue Day:** Sunday, December 27, 2026, 🔵 Blue Day (C++), extra day off. Warm-up `3 % 7` = 3, `4 % 8` = 4 ✅. Bouras 7.9 Ex. 5 ii (6), Ex. 8 6/6, Ex. 9 2/2 (substituted 5 for b = 2 in ii), Ex. 10 ✅, Ex. 11 (first changed the operators instead of filling the blanks; then ii = 1, i = -3), Ex. 12 ✅. **Bouras Ch. 7 finished.** Knowledge report updated.
+- **Resume Here (Tue Dec 29, split day: C++ block, then Swift block):** 🔵 Bouras Ch. 8 (Trace Tables) → skip Ch. 9 → Ch. 10.
 - **Swift level check (Sun Dec 6, rest day):** about 8.5/10. Results in `01_Assessments/swift/swift_assessment_2026-12-06.md`. Swift Module 1 ~70%, Module 2 ~40%.
-- **Next Orange Day (Mon Dec 28):** finish `02_Days/Dec26_Orange/ageCheck.swift`: line 14 needs `?? ""` (readLine gives `String?`), delete `var age: String` and write `let age = Int(input)` (gives `Int?`), print `unwrappedAge + 1`. Run with `25`, `twenty`, and Enter only. Then TSPL The Basics → Error Handling → Assertions and Preconditions (finishes The Basics → knowledge report update).
+- **Next Orange block (Tue Dec 29, after the C++ block):** TSPL Strings and Characters (new chapter). Warm-up: `precondition(120 <= 100, ...)` stops the program; code after do/catch always runs. Keep the two blocks separate (CLAUDE.md rule 2: no mixing syntax in one lesson).
 
 ## Book Checkpoints
 - **🔵 C++ (*Bouras 3rd Ed.*):** Ch. 1–3 done (Dec 1). Ch. 4–5.7 read, 5.8 True/False done (Dec 3). **Ch. 5 done** (5.9 + 5.10 on Dec 5). **Ch. 6 done** (6.1, 6.3 on Dec 8; 6.2, 6.4, 6.5 on Dec 10). Ch. 7.1–7.4 done (Dec 12), 7.5 done (Dec 14), 7.6 done (Dec 16), **Ch. 7 done** (7.7 19/24, 7.8 5/8, 7.9 all 12 exercises, Dec 12–27). Next: Ch. 8.
-- **🟠 Swift (*The Swift Programming Language, 6.2* — `04_Books/swift_book.epub`):** The Basics in progress — Constants and Variables ✅, Comments ✅, Semicolons ✅, Integers ✅, Floating-Point Numbers ✅, Type Safety and Type Inference ✅ (Dec 9), Numeric Literals ✅, Numeric Type Conversion ✅ (Dec 15). Basic Operators chapter ✅ (Dec 17, Dec 22). The Basics: Type Aliases ✅, Booleans ✅, Tuples ✅ (Dec 24), Optionals ✅ (Dec 26). Next: finish ageCheck.swift → Error Handling → Assertions.
+- **🟠 Swift (*The Swift Programming Language, 6.2* — `04_Books/swift_book.epub`):** The Basics in progress — Constants and Variables ✅, Comments ✅, Semicolons ✅, Integers ✅, Floating-Point Numbers ✅, Type Safety and Type Inference ✅ (Dec 9), Numeric Literals ✅, Numeric Type Conversion ✅ (Dec 15). Basic Operators chapter ✅ (Dec 17, Dec 22). The Basics: Type Aliases ✅, Booleans ✅, Tuples ✅ (Dec 24), Optionals ✅ (Dec 26), Error Handling ✅, Assertions and Preconditions ✅ (Dec 28). **The Basics chapter done.** Next: Strings and Characters.
 
 ## Completed Concepts & Exercises
 - [x] C++ compiler & console environment set up (CLion → Apple clang 21.0.0, CMake 4.4.2 + Ninja, LLDB 21.1.7)
@@ -55,7 +55,10 @@
 - [x] 7.9 Ex. 1–7 (Dec 25): syntax check 8/10, types 6/6, precedence matching 4/4, `b++` output 2/2, `%` set 6/6 with steps, Ex. 7 trace tables done (only the variable on the left changes; first table wrongly changed `a` on the `c` line)
 - [x] TSPL Optionals (Dec 26): `Int?` vs `Int` (`var name: String = nil` won't compile ✅); `Int("text")` → `Int?` (nil for "4.2" and ""); `??` default; `if let` unwraps to a plain value; `!` unwraps or crashes
 - [x] 7.9 Ex. 8–12 (Dec 27): `%` 6/6, Ex. 9 2/2, string `+=` output, Ex. 11 blanks (`-3`, `1`), variable vs text `California`. Ch. 7 complete
-- [x] Knowledge report updated after Ch. 5, Ch. 6, TSPL Basic Operators, and Ch. 7 (C++ curve point Dec 5 ≈ 21%); PDF rebuilt
+- [x] `ageCheck.swift` (Dec 28): `readLine() ?? ""`, `Int(input)`, `if let`, tested 3 inputs
+- [x] TSPL Error Handling (Dec 28): `throws`, `try`, `do`/`catch`; an error skips the rest of `do`; code after the block always runs
+- [x] TSPL Assertions and Preconditions (Dec 28): `assert` (debug only) vs `precondition` (always); false condition stops the program; user input → `if let`, not assertions
+- [x] Knowledge report updated after Ch. 5, Ch. 6, TSPL Basic Operators, Ch. 7, and TSPL The Basics (C++ curve point Dec 5 ≈ 21%); PDF rebuilt
 - [x] `%` remainder fixed (`4 % 10`, `3 % 7`, `15 % 7`, `10 % 4` correct)
 - [x] Swift Diagnostic Q4 (`01_Assessments/swift/swift_exercise_1.swift`): `readLine()` + `??` + `let`, verified with name / no input
 - [x] Swift `let` vs `var`, type inference (`10` → Int, `10.0` → Double, `"10"` → String), type annotations
