@@ -36,22 +36,22 @@
 <body>
 
 <h1>Knowledge Report: C++ &amp; Swift</h1>
-<p class="sub">Last updated: December 28, 2026 · After Bouras Ch. 7 (C++) · After TSPL The Basics (Swift) · Phase 1, Module 2 (Swift Module 7 started)</p>
+<p class="sub">Last updated: December 29, 2026 · Bouras Ch. 7 done + Ch. 8 part 1 (C++) · TSPL The Basics done + Strings part 1–2 (Swift) · Phase 1, Module 2</p>
 
 <h2>At a Glance</h2>
 <table>
   <tr><th>Area</th><th>Level</th><th>Estimate</th></tr>
   <tr><td>C++ Module 1: Setup, I/O (Ch. 1–6 done)</td><td class="ok">Solid</td><td><span class="bar"><span style="width:95%"></span></span>~95%</td></tr>
-  <tr><td>C++ Module 2: Variables, Types, Operators</td><td class="warn">In progress</td><td><span class="bar"><span style="width:55%"></span></span>~55%</td></tr>
+  <tr><td>C++ Module 2: Variables, Types, Operators</td><td class="warn">In progress</td><td><span class="bar"><span style="width:57%"></span></span>~57%</td></tr>
   <tr><td>C++ Modules 3–6</td><td class="bad">Not started</td><td><span class="bar"><span style="width:2%"></span></span>~0–5%</td></tr>
   <tr><td>Swift Module 1: Setup, I/O</td><td class="ok">Good</td><td><span class="bar sw"><span style="width:80%"></span></span>~80%</td></tr>
-  <tr><td>Swift Module 2: Variables, Types, Operators</td><td class="ok">Mostly done</td><td><span class="bar sw"><span style="width:85%"></span></span>~85%</td></tr>
+  <tr><td>Swift Module 2: Variables, Types, Operators</td><td class="ok">Mostly done</td><td><span class="bar sw"><span style="width:90%"></span></span>~90%</td></tr>
   <tr><td>Swift Modules 3 and 7 (Decisions, Optionals)</td><td class="warn">Basics only</td><td><span class="bar sw"><span style="width:25%"></span></span>~20% / ~25%</td></tr>
   <tr><td>Swift Modules 4–6</td><td class="bad">Not started</td><td><span class="bar sw"><span style="width:0%"></span></span>0%</td></tr>
 </table>
 
 <h2 class="cpp">🔵 C++ (Bouras 3rd Ed.)</h2>
-<p class="sub">Chapters done: 1–3 (Dec 1) · 4 read · 5 done: 5.8 (Dec 3), 5.9–5.10 (Dec 5) · 6 done: 6.1, 6.3 (Dec 8), 6.2, 6.4, 6.5 (Dec 10) · 7.1–7.6 done (Dec 12–16) · <strong>7 done</strong>: 7.7 19/24, 7.8 5/8 (Dec 18–23), 7.9 Ex. 1–12 (Dec 25, 27) · Next: Ch. 8 (Trace Tables) → skip Ch. 9 → Ch. 10</p>
+<p class="sub">Chapters done: 1–3 (Dec 1) · 4 read · 5 done: 5.8 (Dec 3), 5.9–5.10 (Dec 5) · 6 done: 6.1, 6.3 (Dec 8), 6.2, 6.4, 6.5 (Dec 10) · 7.1–7.6 done (Dec 12–16) · <strong>7 done</strong>: 7.7 19/24, 7.8 5/8 (Dec 18–23), 7.9 Ex. 1–12 (Dec 25, 27) · 8.1, Ex. 8.1-1 to 8.1-3 (Dec 29) · Next: Ex. 8.1-4 → 8.2 → 8.3 → skip Ch. 9 → Ch. 10</p>
 <div class="curve" id="curve-cpp"></div>
 
 <h3>What you know</h3>
@@ -97,6 +97,8 @@
   <tr><td>Syntax and type checks: <code>a = hello</code> is a variable (valid), <code>=+</code> isn't <code>+=</code>; quotes decide the type</td><td>7.9 Ex. 1 8/10, Ex. 2 6/6</td></tr>
   <tr><td><code>%</code> chains with steps: <code>10 % 6 % 3</code> = 1, <code>100 / 10 % 3</code> = 1</td><td>7.9 Ex. 6, 6/6</td></tr>
   <tr><td><code>%</code> set 6/6 (<code>3 % 1</code> = 0, <code>2 % 2</code> = 0); <code>b * (a % b) + a / b</code> with steps; string <code>+=</code> output; variable vs text with the same word (<code>California</code>)</td><td>7.9 Ex. 8–12 (Dec 27)</td></tr>
+  <tr><td>Official trace table format (Step, Statement, Notes, <code>?</code>, input and output rows); <code>double</code> into <code>int</code> chops in a trace</td><td>Ex. 8.1-1 (input 4.5 → displays 5), 8.1-2 (Dec 29)</td></tr>
+  <tr><td>Swapping two variables needs a <code>temp</code>; <code>a = b; b = a;</code> loses a value</td><td>Ex. 8.1-3 traced; <code>Dec29_Blue/swap.cpp</code> built, found the backwards line himself</td></tr>
 </table>
 
 <h3>Weak spots</h3>
@@ -107,18 +109,19 @@
   <tr><td>Absolute words: "must" vs. "should" (5.8 Q12), "completely" (5.9 Q3)</td><td class="warn">Improving</td><td>Test the option for zero exceptions. 5.9 Q8 ("never") passed the test on its own; Q3 needed a guided retry.</td></tr>
   <tr><td>Naming rules vs. conventions (5.8 Q14)</td><td class="warn">Improving (5.9 Q7 correct)</td><td>Rules: the compiler enforces them. Conventions: style choices.</td></tr>
   <tr><td>Integer division, <code>cout</code> dropping <code>.0</code>, left-to-right <code>/ * %</code></td><td class="ok">Learned (Dec 12)</td><td>Write every step; in-head answers were wrong.</td></tr>
-  <tr><td>Trace tables</td><td class="warn">Practicing (Ex. 7 done Dec 25)</td><td>Values carry down until changed; only the variable on the left changes. Redo Ch. 7 Ex. 7 with one.</td></tr>
+  <tr><td>Trace tables</td><td class="ok">Solid (Ch. 8: 8.1-1 to 8.1-3 correct, Dec 29)</td><td>Values carry down until changed; only the variable on the left changes. Redo Ch. 7 Ex. 7 with one.</td></tr>
   <tr><td>Skipping the "why": letter answers given without a reason (5.9 Q1, Q4, Q5; 6.5 Q1, Q2)</td><td class="warn">Open</td><td>Every answer gets a reason. Explain why the wrong options are wrong, too.</td></tr>
   <tr><td>Forgetting <code>std::</code> (<code>cin</code>, <code>getline</code>, <code>string</code>) and <code>#include &lt;string&gt;</code></td><td class="warn">Recurring (<code>table.cpp</code> correct, but <code>full_name.cpp</code> Dec 16 had both slips again)</td><td>Both slips in <code>getline_fix.cpp</code> and <code>tabs.cpp</code> (Dec 8). Read the first <code>error:</code> line.</td></tr>
   <tr><td>Reading an <code>int</code>: forgot <code>std::cin &gt;&gt; age;</code> and tried <code>getline</code></td><td class="warn">Open</td><td><code>getline</code> is for strings only.</td></tr>
   <tr><td>True/False: right reason, wrong letter (7.7 Q7, Q11); not reading the whole statement</td><td class="ok">Fixed (7.7 Q13–Q18 6/6, Dec 21)</td><td>After writing the reason, check that the letter agrees with it.</td></tr>
   <tr><td><code>=</code> read as "is equal to" (7.7 Q1, 7.8 Q2, Q5); thought <code>MOD</code> is a C++ keyword (7.7 Q10)</td><td class="bad">Recurring (3 times)</td><td><code>=</code> means "put into". <code>MOD</code> is flowchart-only; C++ uses <code>%</code>.</td></tr>
   <tr><td>Substitution slips (Ex. 9 ii used 5 for b = 2) and changing the code instead of filling a blank (Ex. 11)</td><td class="warn">Open</td><td>Check each letter against its value; change only what the exercise asks.</td></tr>
+  <tr><td><code>cin</code> only reads into variables: wrote <code>cin &gt;&gt; a &gt;&gt; std::endl</code> and <code>&gt;&gt; "\n"</code> (Dec 29)</td><td class="warn">Open</td><td><code>endl</code> and <code>"\n"</code> belong to <code>cout</code> only.</td></tr>
   <tr><td>Code hygiene: indentation, comments that go out of date, consistent prompt style</td><td class="warn">Ongoing</td><td>Review each program before compiling</td></tr>
 </table>
 
 <h2 class="swift">🟠 Swift (The Swift Programming Language, 6.2)</h2>
-<p class="sub">Chapters done: <strong>The Basics</strong> (Dec 4–28), <strong>Basic Operators</strong> (Dec 17, 22) · Level check Dec 6: about 8.5/10 · Next: Strings and Characters (Tue Dec 29)</p>
+<p class="sub">Chapters done: <strong>The Basics</strong> (Dec 4–28), <strong>Basic Operators</strong> (Dec 17, 22) · Strings and Characters parts 1–2 (Dec 29) · Level check Dec 6: about 8.5/10 · Next: rest of Strings and Characters (Thu Dec 31)</p>
 <div class="curve" id="curve-swift"></div>
 
 <h3>What you know</h3>
@@ -158,6 +161,8 @@
   <tr><td>Input validation: <code>Int(readLine() ?? "")</code> with <code>if let</code>; tested a number, a word, and an empty answer</td><td><code>Dec28_Orange/ageCheck.swift</code> (3 test runs)</td></tr>
   <tr><td>Error handling: <code>throws</code>, <code>try</code>, <code>do</code>/<code>catch</code>; an error skips the rest of <code>do</code></td><td>Dec 28 check (missed the line after the block)</td></tr>
   <tr><td><code>assert</code> (debug only) vs <code>precondition</code> (always); assertions for programmer bugs, <code>if let</code> for user input</td><td>Dec 28 check (Q2 ✅, Q1 after explanation)</td></tr>
+  <tr><td>Strings: <code>.isEmpty</code>, <code>.count</code> (spaces count), <code>let</code>/<code>var</code>, escapes <code>\"</code> and <code>#"..."#</code>, <code>.append</code>, <code>hasPrefix</code>/<code>hasSuffix</code></td><td>Dec 29 checks (hasPrefix/hasSuffix 3/3)</td></tr>
+  <tr><td><code>if</code> / <code>else if</code> / <code>else</code> with string checks; testing edge cases on his own (<code>1</code>, <code>nil</code>, empty)</td><td><code>Dec29_Orange/file_check.swift</code></td></tr>
 </table>
 
 <h3>Weak spots</h3>
@@ -173,6 +178,7 @@
   <tr><td>Base conversion (hex/octal/binary): needed a full walkthrough; <code>0xFF</code> first said 256</td><td class="warn">Open</td><td>Digit × place value, then add.</td></tr>
   <tr><td>Combining logical operators in your head (Dec 22 lines 1 and 3); <code>true || false</code> answered false twice (Dec 24)</td><td class="warn">Improving (Dec 26 warm-up correct)</td><td>Write each step: replace names with true/false, then reduce.</td></tr>
   <tr><td>Optionals: <code>Int("4.2")</code> and <code>Int("")</code> are <code>nil</code> (text), not like <code>Int(4.2)</code> (number); after <code>if let</code> or <code>!</code> the value is plain, not <code>Optional(...)</code></td><td class="warn">Improving (predicted <code>Int("")</code> = nil on Dec 28)</td><td>Fixed in <code>ageCheck.swift</code> (Dec 28): Enter now gives "not a valid age".</td></tr>
+  <tr><td>A space is a character: <code>" ".isEmpty</code> is false; <code>print(a, b)</code> prints <code>a b</code>, not a tuple (Dec 29)</td><td class="warn">Open</td><td>Count every character, spaces included.</td></tr>
   <tr><td>Skipping the "why" (Q1 line A, asked twice)</td><td class="warn">Open</td><td>Every answer gets a reason.</td></tr>
 </table>
 
@@ -192,7 +198,8 @@ const CURVES = {
       { date: "2026-12-21", pct: 23.7, note: "7.7 Q13–18" },
       { date: "2026-12-23", pct: 24.0, note: "7.7–7.8" },
       { date: "2026-12-25", pct: 24.5, note: "7.9 Ex. 1–7" },
-      { date: "2026-12-27", pct: 25.0, note: "Ch. 7" }
+      { date: "2026-12-27", pct: 25.0, note: "Ch. 7" },
+      { date: "2026-12-29", pct: 25.3, note: "Ch. 8 (part)" }
     ]
   },
   swift: {
@@ -206,7 +213,8 @@ const CURVES = {
       { date: "2026-12-22", pct: 24.3, note: "Basic Operators" },
       { date: "2026-12-24", pct: 25.7, note: "Aliases–Tuples" },
       { date: "2026-12-26", pct: 27.1, note: "Optionals" },
-      { date: "2026-12-28", pct: 30.0, note: "The Basics" }
+      { date: "2026-12-28", pct: 30.0, note: "The Basics" },
+      { date: "2026-12-29", pct: 30.7, note: "Strings (part)" }
     ]
   }
 };
