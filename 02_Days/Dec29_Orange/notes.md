@@ -20,4 +20,4 @@
 - Edge cases I tried: `1`, `nil`, `nil.swift`, empty
 
 ## Next Orange Day
-- Fix the "Not a Swift file: NAME" line → rest of Strings and Characters
+- Rest of Strings and Characters (file_check.swift fixed: `Not a Swift file: \(fileName)`)

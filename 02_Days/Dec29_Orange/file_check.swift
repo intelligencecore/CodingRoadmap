@@ -25,6 +25,6 @@ import Foundation
 	} else if fileName.hasSuffix(".swift"){
 		print("Swift file: \(fileName) (\(fileName.count) characters)")	
 	} else {
-		print("This doesn't look like a Swift file.")
+		print("Not a Swift file: \(fileName)")
 	}
 

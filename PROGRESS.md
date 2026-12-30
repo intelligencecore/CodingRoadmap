@@ -3,17 +3,14 @@
 ## Current Status
 - **Active Phase:** Phase 1 — Programming Foundations
 - **Active Module:** C++ Module 1 done (Bouras Ch. 1–6, Dec 10) → Module 2 (Ch. 7–14) / Swift: TSPL The Basics
-- **Last Session:** Tuesday, December 29, 2026, split day (🔵 C++ block, then 🟠 Swift block).
-  - 🔵 Bouras Ch. 8: 8.1 format (`?`, input rows, `double` → `int` chops), Ex. 8.1-1 (input 4.5 → 5) ✅, Ex. 8.1-2 (`Beautiful` ×3) ✅, Ex. 8.1-3 swap: traced the broken swap (7 7) ✅ and the `temp` swap (two statements in one row at first). Built `02_Days/Dec29_Blue/swap.cpp`: fixed `cin >> a >> std::endl` / `>> "\n"` (cin only reads into variables) and found the backwards `a = temp` himself.
-  - 🟠 TSPL Strings and Characters parts 1–2: warm-up 2/2, `.isEmpty` (missed `" ".isEmpty` = false), `.count` (counted the space), `let` can't change, `\"` and `#"..."#`, `hasPrefix`/`hasSuffix` 3/3, `print(a, b)` prints with a space (not a tuple). Built `02_Days/Dec29_Orange/file_check.swift`, fixed `.hasSuffix(.swift)` (needs quotes), tested 6+ inputs on his own.
-- **Last Blue Day:** Sunday, December 27, 2026 (Ch. 7 finished).
-- **Last Orange Day:** Monday, December 28, 2026 (TSPL The Basics finished).
-- **Resume Here (next Blue Day, Wed Dec 30):** Bouras Ex. 8.1-4 (swap without `temp`) → 8.2 True/False → 8.3 Review Exercises → **Ch. 8 finished** (report update) → skip Ch. 9 → Ch. 10. Warm-up: read `temp = a` as "put a into temp".
+- **Last Session:** Wednesday, December 30, 2026, 🔵 Blue Day (C++). Warm-up: `temp = a` → "a goes into temp" ✅. Ex. 8.1-4 arithmetic swap traced (step 5 used the old `a` at first; displays `7 5`); strings can't use it (no `-`). 8.2 True/False 4/4. 8.3 Ex. 1 (input 3, doubles: thought `39.0 / 6` was 6 until he saw `double a, b, c, d;`; `d--` alone = `d = d - 1`; displays 41.25), Ex. 2 (input 3: used `a` for `b` in `c = b % 7` at first; displays `40, 1, 1, 40`), Ex. 3 (8, 4: `d -= c + d % c` → -78; displays `78, -78, 38`). **Bouras Ch. 8 finished.** Knowledge report updated.
+- **Last Orange Day:** Tuesday, December 29, 2026 (split day: Strings parts 1–2, `file_check.swift`).
+- **Resume Here (next Blue Day, Fri Jan 1, 2027 or later):** skip Ch. 9 (Visual Studio) → Bouras Ch. 10 → onward. Optional extra practice: 8.3 Ex. 2 with inputs 4 and 1, Ex. 3 with 4, 4. Warm-up: read the declaration line first (`double` keeps decimals, `int` drops them).
 - **Swift level check (Sun Dec 6, rest day):** about 8.5/10. Results in `01_Assessments/swift/swift_assessment_2026-12-06.md`. Swift Module 1 ~70%, Module 2 ~40%.
-- **Next Orange Day (Thu Dec 31):** fix the last `file_check.swift` line to `Not a Swift file: NAME` → TSPL Strings and Characters, rest: Unicode, Counting, String Indices, Substrings, Inserting/Removing, Comparing (finishes the chapter). Warm-up: `" ".isEmpty` = false; `print(a, b)` prints `a b`.
+- **Next Orange Day (Thu Dec 31):** TSPL Strings and Characters, rest: Unicode, Counting, String Indices, Substrings, Inserting/Removing, Comparing (finishes the chapter). Warm-up: `" ".isEmpty` = false; `print(a, b)` prints `a b`.
 
 ## Book Checkpoints
-- **🔵 C++ (*Bouras 3rd Ed.*):** Ch. 1–3 done (Dec 1). Ch. 4–5.7 read, 5.8 True/False done (Dec 3). **Ch. 5 done** (5.9 + 5.10 on Dec 5). **Ch. 6 done** (6.1, 6.3 on Dec 8; 6.2, 6.4, 6.5 on Dec 10). Ch. 7.1–7.4 done (Dec 12), 7.5 done (Dec 14), 7.6 done (Dec 16), **Ch. 7 done** (7.7 19/24, 7.8 5/8, 7.9 all 12 exercises, Dec 12–27). Ch. 8: 8.1, Ex. 8.1-1 to 8.1-3 (Dec 29). Next: Ex. 8.1-4 → 8.2 → 8.3.
+- **🔵 C++ (*Bouras 3rd Ed.*):** Ch. 1–3 done (Dec 1). Ch. 4–5.7 read, 5.8 True/False done (Dec 3). **Ch. 5 done** (5.9 + 5.10 on Dec 5). **Ch. 6 done** (6.1, 6.3 on Dec 8; 6.2, 6.4, 6.5 on Dec 10). Ch. 7.1–7.4 done (Dec 12), 7.5 done (Dec 14), 7.6 done (Dec 16), **Ch. 7 done** (7.7 19/24, 7.8 5/8, 7.9 all 12 exercises, Dec 12–27). **Ch. 8 done** (Dec 29–30: 8.1-1 to 8.1-4, 8.2 4/4, 8.3 Ex. 1–3). Next: skip Ch. 9 → Ch. 10.
 - **🟠 Swift (*The Swift Programming Language, 6.2* — `04_Books/swift_book.epub`):** The Basics in progress — Constants and Variables ✅, Comments ✅, Semicolons ✅, Integers ✅, Floating-Point Numbers ✅, Type Safety and Type Inference ✅ (Dec 9), Numeric Literals ✅, Numeric Type Conversion ✅ (Dec 15). Basic Operators chapter ✅ (Dec 17, Dec 22). The Basics: Type Aliases ✅, Booleans ✅, Tuples ✅ (Dec 24), Optionals ✅ (Dec 26), Error Handling ✅, Assertions and Preconditions ✅ (Dec 28). **The Basics chapter done.** Strings and Characters parts 1–2 (Dec 29). Next: rest of Strings and Characters.
 
 ## Completed Concepts & Exercises
@@ -62,8 +59,9 @@
 - [x] TSPL Error Handling (Dec 28): `throws`, `try`, `do`/`catch`; an error skips the rest of `do`; code after the block always runs
 - [x] TSPL Assertions and Preconditions (Dec 28): `assert` (debug only) vs `precondition` (always); false condition stops the program; user input → `if let`, not assertions
 - [x] Bouras Ch. 8 part 1 (Dec 29): trace table format, double→int in a table (135 % 10 = 5), name vs text (`Beautiful` ×3), swap bug and `temp` fix; `swap.cpp` built and debugged
-- [x] TSPL Strings parts 1–2 (Dec 29): `.isEmpty`, `.count`, `let`/`var`, escapes, `Character`, `.append`, `hasPrefix`/`hasSuffix`; `file_check.swift` with `if`/`else if`/`else`, tested 6+ inputs including edge cases
-- [x] Knowledge report updated after Ch. 5, Ch. 6, TSPL Basic Operators, Ch. 7, and TSPL The Basics (C++ curve point Dec 5 ≈ 21%); PDF rebuilt
+- [x] TSPL Strings parts 1–2 (Dec 29): `.isEmpty`, `.count`, `let`/`var`, escapes, `Character`, `.append`, `hasPrefix`/`hasSuffix`; `file_check.swift` with `if`/`else if`/`else`, tested 6+ inputs including edge cases; output matches the spec exactly (last line fixed Dec 29)
+- [x] Bouras Ch. 8 part 2 (Dec 30): arithmetic swap traced; 8.2 4/4; 8.3 full trace tables with doubles, `%`, `+=`, `-=`, `--`, negative results
+- [x] Knowledge report updated after Ch. 5, Ch. 6, TSPL Basic Operators, Ch. 7, TSPL The Basics, and Ch. 8 (C++ curve point Dec 5 ≈ 21%); PDF rebuilt
 - [x] `%` remainder fixed (`4 % 10`, `3 % 7`, `15 % 7`, `10 % 4` correct)
 - [x] Swift Diagnostic Q4 (`01_Assessments/swift/swift_exercise_1.swift`): `readLine()` + `??` + `let`, verified with name / no input
 - [x] Swift `let` vs `var`, type inference (`10` → Int, `10.0` → Double, `"10"` → String), type annotations
@@ -82,6 +80,7 @@
 - **`p2.swift` now:** line 2 was cleared entirely, so the file is one comment spanning lines 1–4 and compiles again. Fine as is.
 - **Ch. 7 habits (Dec 12):** write every step (in-head answers were wrong, written ones right). Declarations missing the variable name twice (`double = 9.0 / 2.0;`). Trace tables: values carry down until changed, and only the variable on the left changes.
 - **Reserved words vs. library (Dec 10):** thought `cin` was a reserved word and put `int`/`double` in the library group. Test: if it needs `std::` or an `#include`, it's not a reserved word.
+- **Declaration line first (Dec 30):** missed that `c` was a `double` (thought `39.0 / 6` = 6). Before tracing, note each variable's type. Also check which variable is on the right side (`b % 7`, not `a % 7`), and show a changed value in the row where it changes (`d--`).
 - **`cin` only reads into variables (Dec 29):** wrote `cin >> a >> std::endl` and then `>> "\n"`. `endl`/`"\n"` belong to `cout` only.
 - **Trace table rows (Dec 29):** one statement per row (put `temp = a` and `a = b` in one row).
 - **Edge-case testing (Dec 29):** tested `1`, `nil`, `nil.swift`, empty on his own in `file_check.swift`. Keep doing this.
