@@ -36,7 +36,7 @@
 <body>
 
 <h1>Knowledge Report: C++ &amp; Swift</h1>
-<p class="sub">Last updated: December 30, 2026 · After Bouras Ch. 8 (C++) · TSPL The Basics done + Strings part 1–2 (Swift) · Phase 1, Module 2</p>
+<p class="sub">Last updated: December 30, 2026 · After Bouras Ch. 8 (C++) · After TSPL Strings and Characters (Swift) · Phase 1, Module 2 → 3</p>
 
 <h2>At a Glance</h2>
 <table>
@@ -45,9 +45,9 @@
   <tr><td>C++ Module 2: Variables, Types, Operators</td><td class="warn">In progress</td><td><span class="bar"><span style="width:62%"></span></span>~62%</td></tr>
   <tr><td>C++ Modules 3–6</td><td class="bad">Not started</td><td><span class="bar"><span style="width:2%"></span></span>~0–5%</td></tr>
   <tr><td>Swift Module 1: Setup, I/O</td><td class="ok">Good</td><td><span class="bar sw"><span style="width:80%"></span></span>~80%</td></tr>
-  <tr><td>Swift Module 2: Variables, Types, Operators</td><td class="ok">Mostly done</td><td><span class="bar sw"><span style="width:90%"></span></span>~90%</td></tr>
+  <tr><td>Swift Module 2: Variables, Types, Operators</td><td class="ok">Done</td><td><span class="bar sw"><span style="width:95%"></span></span>~95%</td></tr>
   <tr><td>Swift Modules 3 and 7 (Decisions, Optionals)</td><td class="warn">Basics only</td><td><span class="bar sw"><span style="width:25%"></span></span>~20% / ~25%</td></tr>
-  <tr><td>Swift Modules 4–6</td><td class="bad">Not started</td><td><span class="bar sw"><span style="width:0%"></span></span>0%</td></tr>
+  <tr><td>Swift Modules 4–6 (Loops, Collections incl. Strings, Functions)</td><td class="warn">Strings only</td><td><span class="bar sw"><span style="width:5%"></span></span>~0% / ~15% / ~0%</td></tr>
 </table>
 
 <h2 class="cpp">🔵 C++ (Bouras 3rd Ed.)</h2>
@@ -123,7 +123,7 @@
 </table>
 
 <h2 class="swift">🟠 Swift (The Swift Programming Language, 6.2)</h2>
-<p class="sub">Chapters done: <strong>The Basics</strong> (Dec 4–28), <strong>Basic Operators</strong> (Dec 17, 22) · Strings and Characters parts 1–2 (Dec 29) · Level check Dec 6: about 8.5/10 · Next: rest of Strings and Characters (Thu Dec 31)</p>
+<p class="sub">Chapters done: <strong>The Basics</strong> (Dec 4–28), <strong>Basic Operators</strong> (Dec 17, 22), <strong>Strings and Characters</strong> (Dec 29–30) · Level check Dec 6: about 8.5/10 · Next: Control Flow (Thu Dec 31)</p>
 <div class="curve" id="curve-swift"></div>
 
 <h3>What you know</h3>
@@ -165,6 +165,7 @@
   <tr><td><code>assert</code> (debug only) vs <code>precondition</code> (always); assertions for programmer bugs, <code>if let</code> for user input</td><td>Dec 28 check (Q2 ✅, Q1 after explanation)</td></tr>
   <tr><td>Strings: <code>.isEmpty</code>, <code>.count</code> (spaces count), <code>let</code>/<code>var</code>, escapes <code>\"</code> and <code>#"..."#</code>, <code>.append</code>, <code>hasPrefix</code>/<code>hasSuffix</code></td><td>Dec 29 checks (hasPrefix/hasSuffix 3/3)</td></tr>
   <tr><td><code>if</code> / <code>else if</code> / <code>else</code> with string checks; testing edge cases on his own (<code>1</code>, <code>nil</code>, empty)</td><td><code>Dec29_Orange/file_check.swift</code></td></tr>
+  <tr><td>Unicode counting; <code>String.Index</code> (<code>startIndex</code>, <code>endIndex</code> is past the end, <code>index(_:offsetBy:)</code>); <code>insert</code>/<code>remove</code>; <code>prefix</code>/<code>suffix</code>; <code>.first</code> with <code>if let</code></td><td>Dec 30 checks + <code>Dec30_Orange/initials.swift</code> (4 inputs tested)</td></tr>
 </table>
 
 <h3>Weak spots</h3>
@@ -180,7 +181,7 @@
   <tr><td>Base conversion (hex/octal/binary): needed a full walkthrough; <code>0xFF</code> first said 256</td><td class="warn">Open</td><td>Digit × place value, then add.</td></tr>
   <tr><td>Combining logical operators in your head (Dec 22 lines 1 and 3); <code>true || false</code> answered false twice (Dec 24)</td><td class="warn">Improving (Dec 26 warm-up correct)</td><td>Write each step: replace names with true/false, then reduce.</td></tr>
   <tr><td>Optionals: <code>Int("4.2")</code> and <code>Int("")</code> are <code>nil</code> (text), not like <code>Int(4.2)</code> (number); after <code>if let</code> or <code>!</code> the value is plain, not <code>Optional(...)</code></td><td class="warn">Improving (predicted <code>Int("")</code> = nil on Dec 28)</td><td>Fixed in <code>ageCheck.swift</code> (Dec 28): Enter now gives "not a valid age".</td></tr>
-  <tr><td>A space is a character: <code>" ".isEmpty</code> is false; <code>print(a, b)</code> prints <code>a b</code>, not a tuple (Dec 29)</td><td class="warn">Open</td><td>Count every character, spaces included.</td></tr>
+  <tr><td>A space is a character: <code>" ".isEmpty</code> is false (missed again Dec 30); <code>print(a, b)</code> prints <code>a b</code> (fixed Dec 30); positions start at 0 (<code>offsetBy: 3</code> = 4th); contradicting answers (count 6 vs. 5 letters)</td><td class="warn">Open</td><td>Count every character, spaces included.</td></tr>
   <tr><td>Skipping the "why" (Q1 line A, asked twice)</td><td class="warn">Open</td><td>Every answer gets a reason.</td></tr>
 </table>
 
@@ -217,7 +218,8 @@ const CURVES = {
       { date: "2026-12-24", pct: 25.7, note: "Aliases–Tuples" },
       { date: "2026-12-26", pct: 27.1, note: "Optionals" },
       { date: "2026-12-28", pct: 30.0, note: "The Basics" },
-      { date: "2026-12-29", pct: 30.7, note: "Strings (part)" }
+      { date: "2026-12-29", pct: 30.7, note: "Strings (part)" },
+      { date: "2026-12-30", pct: 33.6, note: "Strings" }
     ]
   }
 };
