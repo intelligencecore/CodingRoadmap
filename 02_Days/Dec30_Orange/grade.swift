@@ -30,5 +30,6 @@ import Foundation
 		print("Grade: F")
 	default: 
 		print("Value invalid or out of range")	
-		} 	}
-
+	}  
+} else  { print("Invalid input")
+}

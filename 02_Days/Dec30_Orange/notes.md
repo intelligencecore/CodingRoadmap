@@ -30,3 +30,21 @@
 
 ## Next Orange Day
 - Control Flow: `if`, `switch`, then loops
+
+---
+
+# Extra Swift block (Dec 30): Control Flow → Conditional Statements
+
+## Key ideas
+- `if` / `else if` / `else`: checks top to bottom, stops at the FIRST true condition
+- `switch` must be exhaustive (needs `default` for Int/String), no fallthrough (no `break` needed)
+- Cases can be ranges: `case 90...100:`, or several values: `case "B", "C":`
+- `case let n where n % 2 == 0:` adds an extra condition
+- Tuples: `case (0, _):` (`_` = any value)
+- "Compile error" = the compiler refuses; "throw" is for error handling
+
+## grade.swift
+- `if let input = readLine(), let score = Int(input)` chains two unwraps with a comma
+- Bug found by MY tests: non-number input printed nothing (no `else`). Fixed Dec 31 → `Invalid input`
+- Tested: 20 → F, 100 → A, 120 → out of range, nil/hello/Enter → Invalid input, -0 → F
+- To do: `default` message → `Score out of range`; test boundaries 90 and 89
